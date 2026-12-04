@@ -16,6 +16,14 @@ pagetitle: "Rau Lab"
 ---
 
 ::: {.hero}
+```{=html}
+<!-- Background video. To change it, replace images/hero-video.mp4 (keep the same name).
+     If the file is missing, the marine-snow picture shows instead. -->
+<video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+  <source src="images/hero-video.mp4" type="video/mp4">
+</video>
+```
+
 # We study how fluids move small things around our world
 
 Transport in multiphase flows, with an emphasis on ocean cohesive and biological particles.

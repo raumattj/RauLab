@@ -45,6 +45,28 @@ a:hover { text-decoration-color: $chlorophyll; }
   padding: clamp(3rem, 9vw, 6.5rem) clamp(1.25rem, 5vw, 3rem);
   margin: 0 0 2.5rem;
   border-radius: 4px;
+  overflow: hidden;
+  isolation: isolate;
+}
+// Background video fills the box behind the text; the picture above shows if it can't play
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+// Dark wash over the video so the white text stays readable (raise 0.55 / 0.25 to darken)
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(6, 20, 30, 0.55), rgba(6, 20, 30, 0.25));
+  z-index: -1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-video { display: none; }   // people who turn off motion see the still picture
 }
 .hero h1 {
   color: #ffffff;
