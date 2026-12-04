@@ -4,6 +4,7 @@ project:
   # Copy the home page background video into the site
   resources:
     - "images/hero-video.mp4"
+    - "images/hero-poster.jpg"
   # Files Quarto should turn into web pages (README stays out of the site)
   render:
     - "*.qmd"
