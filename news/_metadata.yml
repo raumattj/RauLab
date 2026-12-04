@@ -1,0 +1,7 @@
+# NEWS ON/OFF SWITCH
+# draft: true hides every news page from the published site (they are kept here, just not published).
+# To turn news back on:
+#   1. Change "true" to "false" below (or delete this file).
+#   2. In _quarto.yml, remove the "# " in front of the two News menu lines.
+#   3. In index.qmd, follow the note at the top to bring back "Latest news" on the home page.
+draft: true

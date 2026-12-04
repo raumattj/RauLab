@@ -1,15 +1,18 @@
 ---
 pagetitle: "Rau Lab"
-listing:
-  id: latest-news
-  contents: news/posts
-  sort: "date desc"
-  max-items: 5
-  type: table
-  fields: [date, title]
-  date-format: "MMM YYYY"
-  sort-ui: false
-  filter-ui: false
+# NEWS is turned off. To show the latest news on the home page again, remove the "# "
+# from the start of the 10 listing lines below, and remove the <!-- and --> around
+# the "Latest news" section at the bottom of this file. (See also news/_metadata.yml.)
+# listing:
+#   id: latest-news
+#   contents: news/posts
+#   sort: "date desc"
+#   max-items: 5
+#   type: table
+#   fields: [date, title]
+#   date-format: "MMM YYYY"
+#   sort-ui: false
+#   filter-ui: false
 ---
 
 ::: {.hero}
@@ -25,9 +28,11 @@ Check out our [research](research/index.qmd) and [people](people.qmd), and feel 
 <!-- To add a lab photo here, put it in images/ and uncomment the next line -->
 <!-- ![](images/lab-photo.jpg){fig-alt="Rau Lab members"} -->
 
+<!--
 ## Latest news
 
 ::: {#latest-news}
 :::
 
 [All news](news/index.qmd)
+-->
