@@ -17,9 +17,10 @@ pagetitle: "Rau Lab"
 
 ::: {.hero}
 ```{=html}
-<!-- Background video. To change it, replace images/hero-video.mp4 (keep the same name).
+<!-- Background video. To change it, replace images/hero-video.mp4 (keep the same name), and
+     images/hero-poster.jpg, the still frame shown while it loads.
      If the file is missing, the marine-snow picture shows instead. -->
-<video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+<video class="hero-video" autoplay muted loop playsinline preload="auto" poster="images/hero-poster.jpg" aria-hidden="true">
   <source src="images/hero-video.mp4" type="video/mp4">
 </video>
 ```
