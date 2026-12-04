@@ -16,8 +16,4 @@ only so this note doesn't get turned into a video.)
 
 ## Why engineers should get involved in oceanography
 
-Video coming soon.
-
-<!-- TODO: replace the "Video coming soon." line above with:
-{{{< video https://www.youtube.com/watch?v=VIDEO_ID >}}}
-(with two braces on each side, and the real video ID) -->
+{{< video https://www.youtube.com/watch?v=8QEYk-kgeHE title="Why engineers should get involved in oceanography" >}}
