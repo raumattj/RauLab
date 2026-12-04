@@ -16,7 +16,13 @@ See also: [Google Scholar](https://scholar.google.com/citations?hl=en&user=2XSDT
 
 ## Journal Articles
 
+### 2025
+
+1. Ziervogel, K., Sweet, J., Song, Y., Bretherton, L., **Rau, M. J.**, Quigg, A., Passow, U. (2025). Sink or Break: Oil Increases Resistance of Phytoplankton Aggregates to Fragmentation. *Limnology and Oceanography Letters*, 10(1), 73–81. [doi:10.1002/lol2.10454](https://doi.org/10.1002/lol2.10454)
+
 ### 2024
+
+1. Angle, B. R., **Rau, M. J.**, Byron, M. L. (2024). Settling of Nonuniform Cylinders at Intermediate Reynolds Numbers. *Physical Review Fluids*, 9, 070501. [doi:10.1103/PhysRevFluids.9.070501](https://doi.org/10.1103/PhysRevFluids.9.070501)
 
 1. Kim, D., **Rau, M. J.** (2024). A Phase-Resolved Force Analysis of Bubble Trapping Behind Cylinders in Liquid-Gas Flows. *International Journal of Multiphase Flow*, 170, 104631. [doi:10.1016/j.ijmultiphaseflow.2023.104631](https://doi.org/10.1016/j.ijmultiphaseflow.2023.104631)
 
@@ -47,7 +53,7 @@ See also: [Google Scholar](https://scholar.google.com/citations?hl=en&user=2XSDT
 
 ### 2020
 
-1. Ackleson, S. G., **Rau, M. J.** (2020). A Method to Measure Marine Particle Aggregate Disruption In Situ. *Limnology and Oceanography: Methods*. [doi:10.1002/lom3.10391](https://doi.org/10.1002/lom3.10391) (open access)
+1. Ackleson, S. G., **Rau, M. J.** (2020). A Method to Measure Marine Particle Aggregate Disruption In Situ. *Limnology and Oceanography: Methods*, 18(11), 644–655. [doi:10.1002/lom3.10391](https://doi.org/10.1002/lom3.10391) (open access)
 
 1. Song, Y., **Rau, M. J.** (2020). Viscous Fluid Flow Inside an Oscillating Cylinder and its Extension to Stokes' Second Problem. *Physics of Fluids*, 32, 043601. [doi:10.1063/1.5144415](https://doi.org/10.1063/1.5144415) · [Preprint](https://doi.org/10.26207/a7x6-3q75)
 
@@ -65,9 +71,11 @@ See also: [Google Scholar](https://scholar.google.com/citations?hl=en&user=2XSDT
 
 1. **Rau, M. J.**, Guo, T., Vlachos, P. P., Garimella, S. V. (2016). Stereo-PIV Measurements of Vapor-Induced Flow Modifications in Confined Jet Impingement Boiling. *International Journal of Multiphase Flow*, 84, 19–33. [doi:10.1016/j.ijmultiphaseflow.2016.03.006](https://doi.org/10.1016/j.ijmultiphaseflow.2016.03.006)
 
-### 2014
+### 2015
 
-1. **Rau, M. J.**, Garimella, S. V., Dede, E. M., Joshi, S. N. (2014). Boiling Heat Transfer from an Array of Round Jets with Hybrid Surface Enhancements. *Journal of Heat Transfer*, 137(7), 071501. [doi:10.1115/1.4029969](https://doi.org/10.1115/1.4029969)
+1. **Rau, M. J.**, Garimella, S. V., Dede, E. M., Joshi, S. N. (2015). Boiling Heat Transfer from an Array of Round Jets with Hybrid Surface Enhancements. *Journal of Heat Transfer*, 137(7), 071501. [doi:10.1115/1.4029969](https://doi.org/10.1115/1.4029969)
+
+### 2014
 
 1. **Rau, M. J.**, Dede, E. M., Garimella, S. V. (2014). Local Single- and Two-Phase Heat Transfer from an Impinging Cross-Shaped Jet. *International Journal of Heat and Mass Transfer*, 79, 432–436. [doi:10.1016/j.ijheatmasstransfer.2014.08.012](https://doi.org/10.1016/j.ijheatmasstransfer.2014.08.012)
 
@@ -83,54 +91,46 @@ See also: [Google Scholar](https://scholar.google.com/citations?hl=en&user=2XSDT
 
 ## Reviewed Conference Proceedings
 
-1. Song, Y., **Rau, M. J.** (2020). Disruption Behavior of Aggregates in a Rotating/Oscillating Cylindrical Tank and Implications for Particle Transport in the Ocean. *Proceedings of the ASME Fluids Engineering Division Summer Meeting*, Orlando, FL, July 12–16, 2020, FEDSM2020-20237.
+1. Davies, E., Nimmo-Smith, A., Nepstad, R., Nordam, T., Bronner, U., Steinvik, A., Giering, S., Masoudi, M., Liu, Z., Helaouet, P., Cursons, K., **Rau, M. J.**, Song, Y., Mostaani, A., Barstein, K., Buscombe, D. (2023). PyOPIA: A Python Ocean Particle Image Analysis Toolbox. *Proceedings of the Particles in Europe (PiE) Meeting*, October 2023.
 
-1. Kim, D., **Rau, M. J.** (2020). Two-Phase Wakes in Adiabatic Liquid-Gas Flow around a Cylinder. *Proceedings of the ASME Fluids Engineering Division Summer Meeting*, Orlando, FL, July 12–16, 2020, FEDSM2020-20279.
+1. Evich, N. A., Larimer, N. R., **Rau, M. J.**, Frecker, M. I. (2020). A Multiobjective Parameter Study of Two-Phase Flow Channel Design. *Proceedings of the ASME 2020 Summer Heat Transfer Conference*, July 2020, HT2020-9041. [doi:10.1115/HT2020-9041](https://doi.org/10.1115/HT2020-9041)
 
-1. Evich, N. A., Larimer, N. R., Frecker, M. I., **Rau, M. J.** (2020). A Multiobjective Parameter Study of Two-Phase Flow Channel Design. *Proceedings of the ASME Summer Heat Transfer Conference*, Orlando, FL, July 12–16, 2020, HT2020-9041.
+1. Song, Y., **Rau, M. J.** (2020). Disruption Behavior of Aggregates in a Rotating/Oscillating Cylindrical Tank and Implications for Particle Transport in the Ocean. *Proceedings of the ASME 2020 Fluids Engineering Division Summer Meeting*, July 2020, FEDSM2020-20237. [doi:10.1115/FEDSM2020-20237](https://doi.org/10.1115/FEDSM2020-20237)
 
-1. Song, Y., **Rau, M. J.** (2019). Characterization of Aggregate Disruption using Organic Marine Particles and Particle Tracking Measurements in Rotating/Oscillating Aggregation Tanks. *Proceedings of the ASME-JSME-KSME 2019 Joint Fluids Engineering Conference*, San Francisco, CA, July 28–August 1, 2019, AJKFLUIDS2019-5499. [doi:10.1115/AJKFluids2019-5499](https://doi.org/10.1115/AJKFluids2019-5499)
+1. Kim, D., **Rau, M. J.** (2020). Two-Phase Wakes in Adiabatic Liquid-Gas Flow around a Cylinder. *Proceedings of the ASME 2020 Fluids Engineering Division Summer Meeting*, July 2020, FEDSM2020-20279. [doi:10.1115/FEDSM2020-20279](https://doi.org/10.1115/FEDSM2020-20279)
 
-1. Angle, R. A., **Rau, M. J.**, Byron, M. L. (2019). Effect of Mass Distribution on Falling Cylindrical Particles at intermediate Reynolds Numbers. *Proceedings of the ASME-JSME-KSME 2019 Joint Fluids Engineering Conference*, San Francisco, CA, July 28–August 1, 2019, AJKFLUIDS2019-5458. [doi:10.1115/AJKFluids2019-5458](https://doi.org/10.1115/AJKFluids2019-5458)
+1. Judd, K. P., Novak, K., Smith, G. B., **Rau, M. J.**, Bourbon, H., Pollock, L. (2020). On the Surface Thermal Expressions of Various Reef Fish. *Proceedings of SPIE 11420, Ocean Sensing and Monitoring XII*, May 2020, 114200M. [doi:10.1117/12.2559915](https://doi.org/10.1117/12.2559915)
 
-1. **Rau, M. J.**, Guo, T., Vlachos, P. P., Garimella, S. V. (2015). Visualization of Confined Jet Impingement with Boiling Using Time-Resolved Stereo-PIV. *Proceedings of the ASME 2015 International Technical Conference and Exhibition on Packaging and Integration of Electronic and Photonic Microsystems*, San Francisco, CA, July 6–10, 2015, InterPACKICNMM2015-48184.
+1. Angle, B. R., **Rau, M. J.**, Byron, M. (2019). Effect of Mass Distribution on Falling Cylindrical Particles at Intermediate Reynolds Numbers. *Proceedings of the ASME-JSME-KSME 2019 Joint Fluids Engineering Conference*, San Francisco, CA, July 2019, AJKFLUIDS2019-5458. [doi:10.1115/AJKFluids2019-5458](https://doi.org/10.1115/AJKFluids2019-5458)
 
-1. Joshi, S., **Rau, M. J.**, Dede, E. (2013). An Experimental Study of a Single-Device Jet Impingement Cooler with Phase Change Using HFE-7100 and a Vapor Extraction Manifold. *Proceedings of the ASME International Mechanical Engineering Congress and Exposition*, San Diego, CA, Nov. 15–21, 2013, IMECE2013-63249.
+1. Song, Y., **Rau, M. J.** (2019). Characterization of Aggregate Disruption using Organic Marine Particles and Particle Tracking Measurements in Rotating/Oscillating Aggregation Tanks. *Proceedings of the ASME-JSME-KSME 2019 Joint Fluids Engineering Conference*, San Francisco, CA, July 2019, AJKFLUIDS2019-5499. [doi:10.1115/AJKFluids2019-5499](https://doi.org/10.1115/AJKFluids2019-5499)
 
-1. Joshi, S. N., **Rau, M. J.**, Dede, E. M., Garimella, S. V. (2013). An Experimental Study of a Multi-Device Jet Impingement Cooler with Phase Change using HFE-7100. *Proceedings of the ASME Summer Heat Transfer Conference*, Minneapolis, MN, July 14–19, 2013, HT2013-17059.
+1. **Rau, M. J.** (2018). Phase-Change Thermal Management Solutions for Advanced Electronics: Two-Phase Jet Impingement Technologies. *Proceedings of the IEEE CPMT Symposium Japan 2018*, Kyoto, Japan, November 2018, pp. 1–2.
 
-1. **Rau, M. J.**, Garimella, S. V. (2013). Local Heat Transfer Distribution under an Impinging Round Jet with Boiling. *Photogallery at the ASME Summer Heat Transfer Conference*, Minneapolis, MN, July 14–19, 2013.
+1. **Rau, M. J.**, Guo, T., Vlachos, P. P., Garimella, S. V. (2015). Visualization of Confined Jet Impingement with Boiling Using Time-Resolved Stereo-PIV. *Proceedings of the ASME 2015 International Technical Conference and Exhibition on Packaging and Integration of Electronic and Photonic Microsystems*, San Francisco, CA, July 2015, InterPACKICNMM2015-48184. [doi:10.1115/IPACK2015-48184](https://doi.org/10.1115/IPACK2015-48184)
+
+1. Joshi, S. N., **Rau, M. J.**, Dede, E. M. (2013). An Experimental Study of a Single-Device Jet Impingement Cooler with Phase Change Using HFE-7100 and a Vapor Extraction Manifold. *Proceedings of the ASME International Mechanical Engineering Congress and Exposition*, San Diego, CA, November 2013, IMECE2013-63249. [doi:10.1115/IMECE2013-63249](https://doi.org/10.1115/IMECE2013-63249)
+
+1. Joshi, S. N., **Rau, M. J.**, Dede, E. M., Garimella, S. V. (2013). An Experimental Study of a Multi-Device Jet Impingement Cooler with Phase Change using HFE-7100. *Proceedings of the ASME Summer Heat Transfer Conference*, Minneapolis, MN, July 2013, HT2013-17059. [doi:10.1115/HT2013-17059](https://doi.org/10.1115/HT2013-17059)
+
+1. **Rau, M. J.**, Garimella, S. V. (2013). Local Heat Transfer Distribution under an Impinging Round Jet with Boiling. *Photogallery at the ASME Summer Heat Transfer Conference*, Minneapolis, MN, July 2013.
 
 ## Popular Articles
 
-1. **Rau, M. J.**, Dede, E. M., Joshi, S. N. (2016). Enhanced Two-Phase Impingement Technologies for Electronics Cooling. *Electronics-Cooling Magazine*, April 2016.
+1. **Rau, M. J.**, Dede, E. M., Joshi, S. N. (2016). Enhanced Two-Phase Impingement Technologies for Electronics Cooling. *Electronics-Cooling Magazine*, April 2016. [Article](https://www.electronics-cooling.com/2016/04/enhanced-two-phase-impingement-technologies-for-electronics-cooling/)
 
-## Selected Seminars and Presentations
+## Patents and Patent Applications
 
-1. **Rau, M. J.**, Ackleson, S. G. (2018). Understanding Marine Aggregate Disruption Dynamics with Novel in-situ Breakup Measurements. *AGU Fall Meeting 2018*, Washington, DC, Dec. 10–14, 2018.
+1. Fierli, D., Capanna, R., **Rau, M. J.** Rotational Fluid Dynamics System for Microalgae Harvesting. U.S. Provisional Patent Application No. 63/778,135, filed March 26, 2025.
 
-1. **Rau, M. J.** (2018). Phase-Change Thermal Management Solutions for Advanced Electronics: Two-Phase Jet Impingement Technologies. **Invited presentation**, *IEEE CPMT Symposium Japan 2018*, Kyoto, Japan, Nov. 19–21, 2018.
+1. Joshi, S. N., Dede, E. M., **Rau, M. J.**, Gaikwad, M. P., Garimella, S. V. Modular Jet Impingement Cooling Apparatuses with Exchangeable Jet Plates. U.S. Patent 9,484,283, issued November 1, 2016. [Google Patents](https://patents.google.com/patent/US9484283)
 
-1. Angle, B. R., **Rau, M. J.**, Byron, M. (2018). Density Distribution Effects on the Settling Dynamics of Nonspherical Particles at Intermediate Reynolds Numbers. *71st Annual Meeting of the APS Division of Fluid Dynamics*, Atlanta, GA, Nov. 18–20, 2018.
+1. Joshi, S. N., Kuhlmann, J. S., **Rau, M. J.**, Gaikwad, M. P. Cooling Apparatuses Having Sloped Vapor Outlet Channels. U.S. Patent 9,460,985, issued October 4, 2016. [Google Patents](https://patents.google.com/patent/US9460985)
 
-1. **Rau, M. J.**, Ackleson, S. G., Smith, G. B. (2018). In-situ Characterization of Marine Aggregate Breakup due to Turbulence. *2018 Ocean Sciences Meeting, AGU/ASLO*, Portland, OR, Feb. 11–16, 2018.
+1. Kuhlmann, J. S., Joshi, S. N., **Rau, M. J.**, Dede, E. M. Cooling Apparatuses Having Sloped Vapor Outlet Channels. U.S. Patent 9,099,295, issued August 4, 2015. [Google Patents](https://patents.google.com/patent/US9099295)
 
-1. **Rau, M. J.**, Ackleson, S. G., Smith, G. B. (2017). Marine Floc Strength and Breakup Response in Turbulent Flow. *70th Annual Meeting of the APS Division of Fluid Dynamics*, Denver, CO, Nov. 19–21, 2017.
+1. **Rau, M. J.**, Dede, E. M., Joshi, S. N., Garimella, S. V. Vehicles, Power Electronics Modules and Cooling Apparatuses with Single-Phase and Two-Phase Surface Enhancement Features. U.S. Patent 8,786,078, issued July 22, 2014. [Google Patents](https://patents.google.com/patent/US8786078)
 
-1. **Rau, M. J.** (2017). Marine Floc Breakup in Turbulent Flow. **Invited presentation**, *Penn State University, Mechanical Engineering 590*, University Park, PA, Nov. 7, 2017.
-
-1. **Rau, M. J.** (2017). Marine Floc Breakup in Turbulent Flow. **Invited presentation**, *Penn State University Fluid Dynamics Research Consortium*, University Park, PA, Sept. 14, 2017.
-
-1. **Rau, M. J.**, Ackleson, S. G. (2017). Marine Floc Breakup in Turbulent Flow. **Invited presentation**, *Johns Hopkins University Center for Environmental and Applied Fluid Mechanics*, Baltimore, MD, June 9, 2017.
-
-1. **Rau, M. J.**, Ackleson, S. G., Smith, G. B. (2016). Marine Particle Aggregate Breakup in Turbulent Flows. *69th Annual Meeting of the APS Division of Fluid Dynamics*, Portland, OR, Nov. 20–22, 2016.
-
-1. Guo, T., **Rau, M. J.**, Vlachos, P. P., Garimella, S. V. (2015). The Effect of Confinement on the Development of an Axisymmetric Wall-Jet in Confined Jet Impingement. *68th Annual Meeting of the APS Division of Fluid Dynamics*, Boston, MA, Nov. 22–24, 2015.
-
-1. Guo, T., **Rau, M. J.**, Vlachos, P. P., Garimella, S. V. (2014). Experimental Investigation of a Confined Developing Axisymmetric Wall Jet. *67th Annual Meeting of the APS Division of Fluid Dynamics*, San Francisco, CA, Nov. 23–25, 2014.
-
-1. **Rau, M. J.**, Garimella, S. V. (2014). Complementary Orifice and Surface Enhancement Geometries for Jet Impingement Boiling Heat Transfer. *International Microelectronics Assembly and Packaging Society Advanced Technology Workshop on Thermal Management*, Los Gatos, CA, Oct. 28–30, 2014.
-
-1. **Rau, M. J.**, Garimella, S. V. (2014). Enhanced Two-Phase Impingement Cooling from Jet Arrays with Complementary Surface Structures. **Invited presentation**, *International Microelectronics Assembly and Packaging Society Indiana Chapter Fall Meeting*, West Lafayette, IN, Oct. 2, 2014.
+1. **Rau, M. J.**, Garimella, S. V., Dede, E. M., Joshi, S. N. Cooling Apparatuses and Power Electronics Modules with Single-Phase and Two-Phase Surface Enhancement Features. U.S. Patent 8,643,173, issued February 4, 2014. [Google Patents](https://patents.google.com/patent/US8643173)
 
 :::
