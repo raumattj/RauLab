@@ -4,21 +4,133 @@ title: "Publications"
 
 <!--
 HOW TO EDIT THIS PAGE
-Add new papers to the top of the right year. Each paper is one line starting with "1."
-(Markdown numbers the list for you, so every line can start with "1.").
-Bold lab members with **double asterisks**. Link the DOI at the end.
+Add new papers to the top of the right year (add a new "### year" heading if needed).
+Each paper is one line starting with "1." (Markdown numbers the list for you).
+**Rau, M. J.** is bolded. Put the article DOI link at the end, then a preprint link if there is one:
+  [doi:10.xxxx/xxxxx](https://doi.org/10.xxxx/xxxxx) · [Preprint](https://...)
 -->
+
+See also: [Google Scholar](https://scholar.google.com/citations?hl=en&user=2XSDTP8AAAAJ)
 
 ::: {.pubs}
 
-## 2025
+## Journal Articles
 
-1. Author, A., **Rau, M. J.** (2025). Paper title. *Journal Name*, volume, pages. [doi:10.xxxx/xxxxx](https://doi.org/10.xxxx/xxxxx)
+### 2024
 
-## 2024
+1. Kim, D., **Rau, M. J.** (2024). A Phase-Resolved Force Analysis of Bubble Trapping Behind Cylinders in Liquid-Gas Flows. *International Journal of Multiphase Flow*, 170, 104631. [doi:10.1016/j.ijmultiphaseflow.2023.104631](https://doi.org/10.1016/j.ijmultiphaseflow.2023.104631)
 
-1. Author, A., **Rau, M. J.** (2024). Paper title. *Journal Name*, volume, pages. [doi:10.xxxx/xxxxx](https://doi.org/10.xxxx/xxxxx)
+1. Cross, N. R., **Rau, M. J.**, Gorski, C. A., Logan, B. E., Hall, D. M. (2024). Simulating Discharge Curves of an All-Aqueous TRAB to Identify Pathways for Improving System Performance. *Journal of the Electrochemical Society*, 171(4), 040547. [doi:10.1149/1945-7111/ad3ebb](https://doi.org/10.1149/1945-7111/ad3ebb)
+
+### 2023
+
+1. Song, Y., Burd, A. B., **Rau, M. J.** (2023). The Deformation of Marine Snow Enables its Disaggregation in Simulated Oceanic Shear. *Frontiers in Marine Science*, 10, 1224518. [doi:10.3389/fmars.2023.1224518](https://doi.org/10.3389/fmars.2023.1224518)
+
+1. Cross, N. R., Vazquez-Sanchez, H., **Rau, M. J.**, Lvov, S. N., Hickner, M. A., Gorski, C. A., Nagaraja, S. S., Sarathy, S. M., Logan, B. E., Hall, D. M. (2023). Hydrocarbon-Based Membranes Cost-Effectively Manage Species Transport and Increase Performance in Thermally Regenerative Batteries. *Electrochimica Acta*, 467, 143090. [doi:10.1016/j.electacta.2023.143090](https://doi.org/10.1016/j.electacta.2023.143090)
+
+1. Kim, D., **Rau, M. J.** (2023). Characterization of Two-Phase Wakes in an Upward Adiabatic Liquid-Gas Flow Around a Cylinder. *ASME Journal of Fluids Engineering*, 145(8), 081402. [doi:10.1115/1.4062091](https://doi.org/10.1115/1.4062091)
+
+1. Cross, N. R., **Rau, M. J.**, Lvov, S. N., Gorski, C. A., Logan, B. E., Hall, D. M. (2023). System Efficiency and Power Assessment of the All-Aqueous Copper Thermally Regenerative Ammonia Battery. *Applied Energy*, 339, 120959. [doi:10.1016/j.apenergy.2023.120959](https://doi.org/10.1016/j.apenergy.2023.120959)
+
+### 2022
+
+1. Song, Y., **Rau, M. J.** (2022). A Novel Method to Study the Fragmentation Behavior of Marine Snow Aggregates in Controlled Shear Flow. *Limnology and Oceanography: Methods*, 20(10), 618–632. [doi:10.1002/lom3.10509](https://doi.org/10.1002/lom3.10509)
+
+1. Cross, N. R., **Rau, M. J.**, Lvov, S. N., Gorski, C. A., Logan, B. E., Hall, D. M. (2022). Power and Energy Capacity Tradeoffs in an All-Aqueous Copper Thermally Regenerative Ammonia Battery. *Journal of Power Sources*, 531, 231339. [doi:10.1016/j.jpowsour.2022.231339](https://doi.org/10.1016/j.jpowsour.2022.231339)
+
+1. Kim, D., **Rau, M. J.** (2022). High-Speed Visualization of Bubble Trapping Wakes in Liquid-Gas Flow Around a Cylinder. *ASME Journal of Fluids Engineering*, 144(4), 040905. [doi:10.1115/1.4053572](https://doi.org/10.1115/1.4053572)
+
+### 2021
+
+1. Cross, N. R., Hall, D. M., Lvov, S. N., Logan, B. E., **Rau, M. J.** (2021). The Impact of Fiber Arrangement and Advective Transport in Porous Electrodes for Silver-Based Thermally Regenerated Batteries. *Electrochimica Acta*, 388, 138527. [doi:10.1016/j.electacta.2021.138527](https://doi.org/10.1016/j.electacta.2021.138527)
+   <!-- TODO: the old site had a "Pre-Print" link here, but it was a placeholder that went nowhere. Add the real preprint URL: · [Preprint](URL) -->
+
+### 2020
+
+1. Ackleson, S. G., **Rau, M. J.** (2020). A Method to Measure Marine Particle Aggregate Disruption In Situ. *Limnology and Oceanography: Methods*. [doi:10.1002/lom3.10391](https://doi.org/10.1002/lom3.10391) (open access)
+
+1. Song, Y., **Rau, M. J.** (2020). Viscous Fluid Flow Inside an Oscillating Cylinder and its Extension to Stokes' Second Problem. *Physics of Fluids*, 32, 043601. [doi:10.1063/1.5144415](https://doi.org/10.1063/1.5144415) · [Preprint](https://doi.org/10.26207/a7x6-3q75)
+
+### 2018
+
+1. **Rau, M. J.**, Ackleson, S. G., Smith, G. B. (2018). Effects of Turbulent Aggregation on Clay Floc Breakup and Implications for the Oceanic Environment. *PLoS ONE*, 13(12), e0207809. [doi:10.1371/journal.pone.0207809](https://doi.org/10.1371/journal.pone.0207809) (open access)
+
+### 2017
+
+1. Guo, T., **Rau, M. J.**, Vlachos, P. P., Garimella, S. V. (2017). Axisymmetric Wall-Jet Development in Confined Jet Impingement. *Physics of Fluids*, 29, 025102. [doi:10.1063/1.4975394](https://doi.org/10.1063/1.4975394)
+
+### 2016
+
+1. **Rau, M. J.**, Vlachos, P. P., Garimella, S. V. (2016). A Tomographic-PIV Investigation of Vapor-Induced Flow Structures in Confined Jet Impingement Boiling. *International Journal of Multiphase Flow*, 84, 86–97. [doi:10.1016/j.ijmultiphaseflow.2016.03.024](https://doi.org/10.1016/j.ijmultiphaseflow.2016.03.024)
+
+1. **Rau, M. J.**, Guo, T., Vlachos, P. P., Garimella, S. V. (2016). Stereo-PIV Measurements of Vapor-Induced Flow Modifications in Confined Jet Impingement Boiling. *International Journal of Multiphase Flow*, 84, 19–33. [doi:10.1016/j.ijmultiphaseflow.2016.03.006](https://doi.org/10.1016/j.ijmultiphaseflow.2016.03.006)
+
+### 2014
+
+1. **Rau, M. J.**, Garimella, S. V., Dede, E. M., Joshi, S. N. (2014). Boiling Heat Transfer from an Array of Round Jets with Hybrid Surface Enhancements. *Journal of Heat Transfer*, 137(7), 071501. [doi:10.1115/1.4029969](https://doi.org/10.1115/1.4029969)
+
+1. **Rau, M. J.**, Dede, E. M., Garimella, S. V. (2014). Local Single- and Two-Phase Heat Transfer from an Impinging Cross-Shaped Jet. *International Journal of Heat and Mass Transfer*, 79, 432–436. [doi:10.1016/j.ijheatmasstransfer.2014.08.012](https://doi.org/10.1016/j.ijheatmasstransfer.2014.08.012)
+
+1. **Rau, M. J.**, Garimella, S. V. (2014). Confined Jet Impingement with Boiling on a Variety of Enhanced Surfaces. *Journal of Heat Transfer*, 136(10), 101503. [doi:10.1115/1.4027942](https://doi.org/10.1115/1.4027942)
+
+### 2013
+
+1. **Rau, M. J.**, Garimella, S. V. (2013). Local Two-Phase Heat Transfer from Arrays of Confined and Submerged Impinging Jets. *International Journal of Heat and Mass Transfer*, 67, 487–498. [doi:10.1016/j.ijheatmasstransfer.2013.08.041](https://doi.org/10.1016/j.ijheatmasstransfer.2013.08.041)
+
+## Book Chapters
+
+1. **Rau, M. J.**, Garimella, S. V. (2018). Two-Phase Jet Impingement: Liquid-Vapor Interactions and Heat Transfer Mapping for Multiscale Surface Enhancement Design. In *Encyclopedia of Two-Phase Heat Transfer and Flow*, Set 3, pp. 221–278. World Scientific Publishing Company.
+
+## Reviewed Conference Proceedings
+
+1. Song, Y., **Rau, M. J.** (2020). Disruption Behavior of Aggregates in a Rotating/Oscillating Cylindrical Tank and Implications for Particle Transport in the Ocean. *Proceedings of the ASME Fluids Engineering Division Summer Meeting*, Orlando, FL, July 12–16, 2020, FEDSM2020-20237.
+
+1. Kim, D., **Rau, M. J.** (2020). Two-Phase Wakes in Adiabatic Liquid-Gas Flow around a Cylinder. *Proceedings of the ASME Fluids Engineering Division Summer Meeting*, Orlando, FL, July 12–16, 2020, FEDSM2020-20279.
+
+1. Evich, N. A., Larimer, N. R., Frecker, M. I., **Rau, M. J.** (2020). A Multiobjective Parameter Study of Two-Phase Flow Channel Design. *Proceedings of the ASME Summer Heat Transfer Conference*, Orlando, FL, July 12–16, 2020, HT2020-9041.
+
+1. Song, Y., **Rau, M. J.** (2019). Characterization of Aggregate Disruption using Organic Marine Particles and Particle Tracking Measurements in Rotating/Oscillating Aggregation Tanks. *Proceedings of the ASME-JSME-KSME 2019 Joint Fluids Engineering Conference*, San Francisco, CA, July 28–August 1, 2019, AJKFLUIDS2019-5499. [doi:10.1115/AJKFluids2019-5499](https://doi.org/10.1115/AJKFluids2019-5499)
+
+1. Angle, R. A., **Rau, M. J.**, Byron, M. L. (2019). Effect of Mass Distribution on Falling Cylindrical Particles at intermediate Reynolds Numbers. *Proceedings of the ASME-JSME-KSME 2019 Joint Fluids Engineering Conference*, San Francisco, CA, July 28–August 1, 2019, AJKFLUIDS2019-5458. [doi:10.1115/AJKFluids2019-5458](https://doi.org/10.1115/AJKFluids2019-5458)
+
+1. **Rau, M. J.**, Guo, T., Vlachos, P. P., Garimella, S. V. (2015). Visualization of Confined Jet Impingement with Boiling Using Time-Resolved Stereo-PIV. *Proceedings of the ASME 2015 International Technical Conference and Exhibition on Packaging and Integration of Electronic and Photonic Microsystems*, San Francisco, CA, July 6–10, 2015, InterPACKICNMM2015-48184.
+
+1. Joshi, S., **Rau, M. J.**, Dede, E. (2013). An Experimental Study of a Single-Device Jet Impingement Cooler with Phase Change Using HFE-7100 and a Vapor Extraction Manifold. *Proceedings of the ASME International Mechanical Engineering Congress and Exposition*, San Diego, CA, Nov. 15–21, 2013, IMECE2013-63249.
+
+1. Joshi, S. N., **Rau, M. J.**, Dede, E. M., Garimella, S. V. (2013). An Experimental Study of a Multi-Device Jet Impingement Cooler with Phase Change using HFE-7100. *Proceedings of the ASME Summer Heat Transfer Conference*, Minneapolis, MN, July 14–19, 2013, HT2013-17059.
+
+1. **Rau, M. J.**, Garimella, S. V. (2013). Local Heat Transfer Distribution under an Impinging Round Jet with Boiling. *Photogallery at the ASME Summer Heat Transfer Conference*, Minneapolis, MN, July 14–19, 2013.
+
+## Popular Articles
+
+1. **Rau, M. J.**, Dede, E. M., Joshi, S. N. (2016). Enhanced Two-Phase Impingement Technologies for Electronics Cooling. *Electronics-Cooling Magazine*, April 2016.
+
+## Selected Seminars and Presentations
+
+1. **Rau, M. J.**, Ackleson, S. G. (2018). Understanding Marine Aggregate Disruption Dynamics with Novel in-situ Breakup Measurements. *AGU Fall Meeting 2018*, Washington, DC, Dec. 10–14, 2018.
+
+1. **Rau, M. J.** (2018). Phase-Change Thermal Management Solutions for Advanced Electronics: Two-Phase Jet Impingement Technologies. **Invited presentation**, *IEEE CPMT Symposium Japan 2018*, Kyoto, Japan, Nov. 19–21, 2018.
+
+1. Angle, B. R., **Rau, M. J.**, Byron, M. (2018). Density Distribution Effects on the Settling Dynamics of Nonspherical Particles at Intermediate Reynolds Numbers. *71st Annual Meeting of the APS Division of Fluid Dynamics*, Atlanta, GA, Nov. 18–20, 2018.
+
+1. **Rau, M. J.**, Ackleson, S. G., Smith, G. B. (2018). In-situ Characterization of Marine Aggregate Breakup due to Turbulence. *2018 Ocean Sciences Meeting, AGU/ASLO*, Portland, OR, Feb. 11–16, 2018.
+
+1. **Rau, M. J.**, Ackleson, S. G., Smith, G. B. (2017). Marine Floc Strength and Breakup Response in Turbulent Flow. *70th Annual Meeting of the APS Division of Fluid Dynamics*, Denver, CO, Nov. 19–21, 2017.
+
+1. **Rau, M. J.** (2017). Marine Floc Breakup in Turbulent Flow. **Invited presentation**, *Penn State University, Mechanical Engineering 590*, University Park, PA, Nov. 7, 2017.
+
+1. **Rau, M. J.** (2017). Marine Floc Breakup in Turbulent Flow. **Invited presentation**, *Penn State University Fluid Dynamics Research Consortium*, University Park, PA, Sept. 14, 2017.
+
+1. **Rau, M. J.**, Ackleson, S. G. (2017). Marine Floc Breakup in Turbulent Flow. **Invited presentation**, *Johns Hopkins University Center for Environmental and Applied Fluid Mechanics*, Baltimore, MD, June 9, 2017.
+
+1. **Rau, M. J.**, Ackleson, S. G., Smith, G. B. (2016). Marine Particle Aggregate Breakup in Turbulent Flows. *69th Annual Meeting of the APS Division of Fluid Dynamics*, Portland, OR, Nov. 20–22, 2016.
+
+1. Guo, T., **Rau, M. J.**, Vlachos, P. P., Garimella, S. V. (2015). The Effect of Confinement on the Development of an Axisymmetric Wall-Jet in Confined Jet Impingement. *68th Annual Meeting of the APS Division of Fluid Dynamics*, Boston, MA, Nov. 22–24, 2015.
+
+1. Guo, T., **Rau, M. J.**, Vlachos, P. P., Garimella, S. V. (2014). Experimental Investigation of a Confined Developing Axisymmetric Wall Jet. *67th Annual Meeting of the APS Division of Fluid Dynamics*, San Francisco, CA, Nov. 23–25, 2014.
+
+1. **Rau, M. J.**, Garimella, S. V. (2014). Complementary Orifice and Surface Enhancement Geometries for Jet Impingement Boiling Heat Transfer. *International Microelectronics Assembly and Packaging Society Advanced Technology Workshop on Thermal Management*, Los Gatos, CA, Oct. 28–30, 2014.
+
+1. **Rau, M. J.**, Garimella, S. V. (2014). Enhanced Two-Phase Impingement Cooling from Jet Arrays with Complementary Surface Structures. **Invited presentation**, *International Microelectronics Assembly and Packaging Society Indiana Chapter Fall Meeting*, West Lafayette, IN, Oct. 2, 2014.
 
 :::
-
-<!-- TODO: copy your full list over from the old Publications page -->
