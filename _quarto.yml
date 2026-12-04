@@ -16,8 +16,9 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: news/index.qmd
-        text: News
+      # NEWS is turned off: see news/_metadata.yml to turn it back on.
+      # - href: news/index.qmd
+      #   text: News
       - href: people.qmd
         text: People
       - href: research/index.qmd
