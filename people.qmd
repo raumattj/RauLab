@@ -1,0 +1,126 @@
+---
+title: "People"
+---
+
+<!--
+HOW TO EDIT THIS PAGE
+Each person is one block that starts and ends with ":::".
+To add a photo: save it in images/people/ (e.g. fierli.jpg), then change
+"placeholder.svg" in that person's block to the new file name.
+Square-ish photos work best; they are cropped to a circle.
+-->
+
+## Faculty
+
+::: {.person}
+![](images/people/MatthewRau.jpg){fig-alt="Matthew Rau"}
+
+**Prof. Matthew J. Rau** is an Associate Professor in the Mechanical and Aerospace Engineering Department at GWU. He joined the department after getting his start at Penn State and previously completed a National Research Council Postdoctoral Fellowship with the U.S. Naval Research Lab. Dr. Rau's research interests revolve around particle transport phenomena the ocean. Contact at matthew.rau (at) gwu.edu.
+:::
+
+## Researcher Scientists
+
+::: {.person}
+![](images/people/DavidFierli.jpeg){fig-alt="David Fierli"}
+
+**Dr. David Fierli** is Rau Lab's Research Scientist. He got his PhD in algal biotechnology at the Atlantic Technological University in Sligo, Ireland. He holds a BSc in agriculture and an MSc in plant and microbial biotechnology. His main expertise is oxidative stress and cell physiology in photosynthetic organisms. His research interest focuses on biotic and abiotic factors regulating algal self-aggregation.
+:::
+
+## Postdoctoral researchers
+
+::: {.person}
+![](images/people/TheoBoulafentis.png){fig-alt="Theo Boulafentis"}
+
+**Dr. Theo Boulafenis** is Rau Lab's postdoc. He still needs his bio filled in.
+:::
+
+## Graduate students
+
+::: {.person}
+![](images/people/SimoneCuccagna.png){fig-alt="Simone Cuccagna"}
+
+**Simone Cuccagna** is a PhD student in the lab and still needs his bio completed.
+:::
+
+::: {.person}
+![](images/people/KendallCosper.png){fig-alt="Kendall Cosper"}
+
+**Kendall Cosper** is a PhD student in the lab and still needs her bio completed.
+:::
+
+::: {.person}
+![](images/people/TomLi.png){fig-alt="Tom Li"}
+
+**Tom Li** is an MS student in the lab and still needs his bio completed.
+:::
+
+## Undergraduate students
+
+::: {.person}
+![](images/people/placeholder.svg){fig-alt="Ronan Mas"}
+
+**Ronan Mas** still needs his bio completed.
+:::
+
+# Alumni
+
+## PhD
+
+::: {.person}
+![](images/people/placeholder.svg){fig-alt="Yixuan Song"}
+
+**Yixuan (ee-shuan) Song** graduated in 2023. He spent his undergraduate days at the University of Michigan–Shanghai Jiao Tong University Joint Institute, majoring in Mechanical Engineering. After that, he received his master's degree from the University of Southern California, working with Dr. Mitul Luhar on heat transfer and simulations in porous structures. Yixuan worked with Dr. Rau to explain how marine phytoplankton aggregates deform and fragment under hydrodynamic shear. He is now a postdoc at the University of Rhode Island.
+:::
+
+::: {.person}
+![](images/people/placeholder.svg){fig-alt="Nicholas Cross"}
+
+**Nicholas Cross** worked with Dr. Rau and was co-advised by Dr. Bruce Logan (PSU) and Dr. Derek Hall (PSU). He is from just outside Portland, Oregon, and graduated from Oregon State University with an H.B.S. in Chemical Engineering and an H.B.A. in International Studies with minors in Physics and Spanish. Nicholas's research worked to improve thermally regenerative batteries through both experimental and numerical techniques to help the technology become economically competitive. He is now a researcher at the Lawrence Livermore National Laboratory. [LinkedIn](https://www.linkedin.com/in/ncro3/).
+:::
+
+::: {.person}
+![](images/people/placeholder.svg){fig-alt="Dohwan Kim"}
+
+**Dohwan Kim** was the lab's first PhD graduate. Originally from South Korea, he graduated from University of California, San Diego with a B.S. in Mechanical Engineering and a minor in Economics. Dohwan worked with Dr. Rau from 2017 to 2022 and completed a thesis on preferential bubble concentration in bluff-body wakes. He is now at Qualcomm. [Personal website](https://sites.psu.edu/dohwankim/) 
+:::
+
+## M.S.
+
+::: {.person}
+![](images/people/placeholder.svg){fig-alt="Swastika Bera"}
+
+**Swastika Bera** completed her M.S. in 2026, studying viscoelastic particles in turbulence.
+:::
+
+::: {.person}
+![](images/people/placeholder.svg){fig-alt="Alanso Johnson"}
+
+**Alanso Johnson** completed his M.S. in 2024, studying the creation of low-intensity homogeneous turbulence in the lab.
+:::
+
+::: {.person}
+![](images/people/placeholder.svg){fig-alt="Nicholas Evich"}
+
+**Nicholas Evich** worked with Dr. Rau and Dr. Mary Frecker (PSU) in developing modern design tools for two-phase thermal fluid systems.
+:::
+
+::: {.person}
+![](images/people/placeholder.svg){fig-alt="Brandon Angle"}
+
+**Brandon Angle** was the lab's very first graduate! While a graduate student, he worked with Dr. Rau and Dr. Margaret Byron (PSU) to study the settling behavior of cylinder particles with non-uniform densities.
+:::
+
+
+## Undergraduates
+
+::: {.person}
+![](images/people/placeholder.svg){fig-alt="Nathan Janssen"}
+
+**Nathan Janssen** graduated from GW in 2026. Within the Rau Lab, Nathan helped develop an in-situ marine particle dewatering device to help fuel an oceanographic microbial fuel cell.
+:::
+
+::: {.person}
+![](images/people/placeholder.svg){fig-alt="Ashley Kraekel"}
+
+**Ashley Kraekel** graduated from GW in 2024. Within the Rau Lab, Ashley researched algae aggregation as an export path for marine contaminants. She is now a PhD student in the Harris Lab at Brown University.
+:::

@@ -1,0 +1,104 @@
+/*-- scss:defaults --*/
+
+// Palette: deep water, seawater, and one chlorophyll accent
+$abyss:       #0f2a36;   // navbar, headings
+$seawater:    #1f6f7a;   // links
+$chlorophyll: #9bb03a;   // accent, used sparingly
+$paper:       #fbfcfc;   // page background
+$silt:        #5b6b70;   // secondary text
+
+$body-bg:       $paper;
+$body-color:    #1d2b30;
+$link-color:    $seawater;
+$headings-color: $abyss;
+$navbar-bg:     $abyss;
+$navbar-fg:     #dfe9ea;
+$navbar-hl:     #ffffff;
+$footer-bg:     $paper;
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap');
+
+$font-family-sans-serif: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+$font-family-serif:      "Literata", Georgia, "Times New Roman", serif;
+$font-family-base:       $font-family-serif;
+$headings-font-family:   $font-family-sans-serif;
+$headings-font-weight:   700;
+$font-size-base:         1.0625rem;
+$line-height-base:       1.65;
+
+/*-- scss:rules --*/
+
+.navbar { font-family: $font-family-sans-serif; }
+.navbar-brand { font-weight: 700; letter-spacing: 0.01em; }
+
+h1, h2, h3 { letter-spacing: -0.01em; }
+h2 { margin-top: 2.5rem; }
+
+a { text-underline-offset: 0.18em; }
+a:hover { text-decoration-color: $chlorophyll; }
+
+// ---- Home page hero: a field of drifting "marine snow" ----
+.hero {
+  position: relative;
+  background: $abyss url("images/marine-snow.svg") center / cover no-repeat;
+  color: #f2f7f7;
+  padding: clamp(3rem, 9vw, 6.5rem) clamp(1.25rem, 5vw, 3rem);
+  margin: 0 0 2.5rem;
+  border-radius: 4px;
+}
+.hero h1 {
+  color: #ffffff;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.1;
+  max-width: 16ch;
+  margin: 0 0 1rem;
+}
+.hero p {
+  max-width: 52ch;
+  font-size: 1.125rem;
+  color: #d4e3e5;
+  margin: 0;
+}
+.hero::after {           // the one accent: a short chlorophyll rule
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: 4px;
+  background: $chlorophyll;
+  margin-top: 1.75rem;
+}
+
+// ---- People ----
+.person {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 1.25rem;
+  align-items: start;
+  margin: 1.5rem 0 2rem;
+}
+.person img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.person p { margin: 0; }
+@media (max-width: 540px) {
+  .person { grid-template-columns: 1fr; }
+}
+
+// Secondary text, e.g. "where they are now"
+.now { color: $silt; font-style: italic; }
+
+// ---- Publications ----
+.pubs ol { padding-left: 1.25rem; }
+.pubs li { margin-bottom: 0.9rem; }
+
+// Videos scale to the column width
+.video-wrap { aspect-ratio: 16 / 9; margin: 1.5rem 0; }
+.video-wrap iframe, .video-wrap video { width: 100%; height: 100%; border: 0; }
+
+// Home news list: no table header, lighter rules
+#latest-news thead { display: none; }
+#latest-news td { padding: 0.55rem 0.5rem 0.55rem 0; }
+#latest-news td:first-child { color: $silt; white-space: nowrap; width: 7.5rem; }

@@ -1,0 +1,12 @@
+---
+title: "Research"
+listing:
+  contents: "*.qmd"
+  type: default
+  sort: "order"
+  fields: [title, description]
+  sort-ui: false
+  filter-ui: false
+---
+
+Our work spans fluid mechanics, interfacial physics, materials, biology, and oceanography. Current and past projects:

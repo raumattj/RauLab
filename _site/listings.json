@@ -1,0 +1,30 @@
+[
+  {
+    "listing": "/research/index.html",
+    "items": [
+      "/research/marine-particle-disaggregation.html",
+      "/research/bubble-trapping-cylinder-wakes.html",
+      "/research/flow-battery-electrodes.html"
+    ]
+  },
+  {
+    "listing": "/news/index.html",
+    "items": [
+      "/news/posts/2024-06-viista-cruise.html",
+      "/news/posts/2024-05-alanso-ms.html",
+      "/news/posts/2024-05-ashley-san-bs.html",
+      "/news/posts/2024-02-ocean-sciences.html",
+      "/news/posts/2023-11-aps-dfd.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/news/posts/2024-06-viista-cruise.html",
+      "/news/posts/2024-05-alanso-ms.html",
+      "/news/posts/2024-05-ashley-san-bs.html",
+      "/news/posts/2024-02-ocean-sciences.html",
+      "/news/posts/2023-11-aps-dfd.html"
+    ]
+  }
+]

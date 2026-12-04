@@ -1,0 +1,33 @@
+---
+pagetitle: "Rau Lab"
+listing:
+  id: latest-news
+  contents: news/posts
+  sort: "date desc"
+  max-items: 5
+  type: table
+  fields: [date, title]
+  date-format: "MMM YYYY"
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {.hero}
+# We study how fluids move small things around our world
+
+Transport in multiphase flows, with an emphasis on ocean cohesive and biological particles.
+:::
+
+The Rau Lab is based in the Mechanical and Aerospace Engineering Department at the George Washington University, but we are an incredibly interdisciplinary group with ongoing research involving fluid mechanics, interfacial physics, materials, biology, and oceanography. We love field work and use lab experiments when we can to fill in critical knowledge gaps.
+
+Check out our [research](research/index.qmd) and [people](people.qmd), and feel free to reach out to Dr. Rau for more info.
+
+<!-- To add a lab photo here, put it in images/ and uncomment the next line -->
+<!-- ![](images/lab-photo.jpg){fig-alt="Rau Lab members"} -->
+
+## Latest news
+
+::: {#latest-news}
+:::
+
+[All news](news/index.qmd)

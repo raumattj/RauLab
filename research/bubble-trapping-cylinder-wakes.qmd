@@ -1,0 +1,7 @@
+---
+title: "Bubble trapping in cylinder wakes"
+description: "Preferential concentration of bubbles in the wakes of bluff bodies in bubbly flows."
+order: 2
+---
+
+<!-- TODO: paste the text and figures from the old "Bubble Trapping in Cylinder Wakes" page. -->

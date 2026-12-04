@@ -1,0 +1,23 @@
+---
+title: "Videos"
+---
+
+<!--
+HOW TO ADD A VIDEO
+YouTube or Vimeo (best for anything longer than a few seconds):
+    {{{< video https://www.youtube.com/watch?v=VIDEO_ID >}}}
+
+Short clip stored in this repo (keep files to a few MB):
+    {{{< video media/my-clip.mp4 >}}}
+
+(Use two curly braces on each side in the real page; three are used here
+only so this note doesn't get turned into a video.)
+-->
+
+## Why engineers should get involved in oceanography
+
+Video coming soon.
+
+<!-- TODO: replace the "Video coming soon." line above with:
+{{{< video https://www.youtube.com/watch?v=VIDEO_ID >}}}
+(with two braces on each side, and the real video ID) -->

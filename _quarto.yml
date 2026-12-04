@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: _site
+  # Files Quarto should turn into web pages (README stays out of the site)
+  render:
+    - "*.qmd"
+    - "research/*.qmd"
+    - "news/**/*.qmd"
+
+website:
+  title: "Rau Lab"
+  description: "We study how fluids move small things around our world."
+  site-url: "https://example.org"   # TODO: change to your domain once you have one
+  favicon: images/favicon.svg
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: news/index.qmd
+        text: News
+      - href: people.qmd
+        text: People
+      - href: research/index.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: videos.qmd
+        text: Videos
+  page-footer:
+    left: "Rau Lab · Mechanical and Aerospace Engineering · The George Washington University"
+    right: "matthew.rau (at) gwu.edu"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    page-layout: article

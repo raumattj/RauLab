@@ -1,0 +1,10 @@
+---
+title: "Marine particle disaggregation"
+description: "How marine aggregates (marine snow) deform and fragment under hydrodynamic shear, and what that means for carbon export."
+order: 1
+---
+
+<!-- TODO: paste the text and figures from the old "Marine Particle Disaggregation" page.
+Figures: save images in images/research/ and add them like this:
+![Caption text](../images/research/aggregate-breakup.jpg)
+-->

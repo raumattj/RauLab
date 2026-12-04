@@ -1,0 +1,24 @@
+---
+title: "Publications"
+---
+
+<!--
+HOW TO EDIT THIS PAGE
+Add new papers to the top of the right year. Each paper is one line starting with "1."
+(Markdown numbers the list for you, so every line can start with "1.").
+Bold lab members with **double asterisks**. Link the DOI at the end.
+-->
+
+::: {.pubs}
+
+## 2025
+
+1. Author, A., **Rau, M. J.** (2025). Paper title. *Journal Name*, volume, pages. [doi:10.xxxx/xxxxx](https://doi.org/10.xxxx/xxxxx)
+
+## 2024
+
+1. Author, A., **Rau, M. J.** (2024). Paper title. *Journal Name*, volume, pages. [doi:10.xxxx/xxxxx](https://doi.org/10.xxxx/xxxxx)
+
+:::
+
+<!-- TODO: copy your full list over from the old Publications page -->
