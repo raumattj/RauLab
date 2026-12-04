@@ -4,7 +4,8 @@ title: "Videos"
 
 <!--
 HOW TO ADD A VIDEO
-YouTube or Vimeo (best for anything longer than a few seconds):
+YouTube: copy the video block at the bottom of this page (it keeps the end-of-video
+suggestions to your own channel). Vimeo, or YouTube without that setting:
     {{{< video https://www.youtube.com/watch?v=VIDEO_ID >}}}
 
 Short clip stored in this repo (keep files to a few MB):
@@ -16,4 +17,9 @@ only so this note doesn't get turned into a video.)
 
 ## Why engineers should get involved in oceanography
 
-{{< video https://www.youtube.com/watch?v=8QEYk-kgeHE title="Why engineers should get involved in oceanography" >}}
+<!-- "?rel=0" at the end of the link limits the suggested videos shown when it ends to
+     videos from the same YouTube channel. To add another video this way, copy this block
+     and change the 11-character video ID (8QEYk-kgeHE) and the title. -->
+<div class="quarto-video ratio ratio-16x9">
+<iframe src="https://www.youtube.com/embed/8QEYk-kgeHE?rel=0" title="Why engineers should get involved in oceanography" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
