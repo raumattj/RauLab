@@ -10,7 +10,7 @@ project:
 website:
   title: "Rau Lab"
   description: "We study how fluids move small things around our world."
-  site-url: "https://example.org"   # TODO: change to your domain once you have one
+  site-url: "https://raumattj.github.io/RauLab"
   favicon: images/favicon.svg
   navbar:
     left:
