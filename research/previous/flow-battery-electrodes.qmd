@@ -1,6 +1,6 @@
 ---
 title: "Electrode design for thermally regenerative flow batteries"
-description: "Experimental and numerical work to make thermally regenerative batteries economically competitive."
+description: "How the arrangement of fibers in porous electrodes controls power and clogging in batteries recharged by waste heat."
 order: 3
 # Old address of this page, so existing links keep working
 aliases:
@@ -8,25 +8,31 @@ aliases:
 ---
 
 <!--
-HOW TO EDIT: replace each "Coming soon" line with text.
-Text from the old "Electrode Design Considerations for Thermally-Regenerated
-Flow Batteries" page can go here.
-Figures: save images in images/research/ and add them like this:
+HOW TO EDIT: change any text below. Figures live in images/research/ and are
+added like this:
 ![Caption text](../../images/research/my-figure.jpg)
 -->
 
 ## Overview
 
-*Coming soon.*
+Thermally regenerative ammonia batteries (TRABs) are hybrid flow batteries that turn low-grade waste heat (below about 100 °C) into electrical power. Instead of being charged with electricity, they are recharged by using heat to separate ammonia from the spent electrolyte. In silver-based TRABs, silver plates onto porous carbon-fiber electrodes as the battery runs, so the electrode's internal structure sets both its power output and how quickly its pores clog. We used 2D simulations, modeling the fibers as arrays of cylinders in cross-flow, to see how fiber arrangement, porosity and flow rate affect silver deposition and battery performance.
 
 ## What we found
 
-*Coming soon.*
+![Flow streamlines and silver-ion concentration around electrode fibers in staggered (a–c) and in-line (d–f) arrangements at 80% void fraction, for increasing Reynolds number. The center plot shows the average silver-ion concentration at the fiber surfaces for all cases. Reproduced from Cross et al., *Electrochimica Acta* (2021).](../../images/research/flow-battery-fig7.jpg){fig-alt="Simulated streamlines and silver-ion concentration around arrays of cylindrical fibers, with a plot of surface concentration against Reynolds number for staggered and in-line arrangements."}
+
+The arrangement of the fibers matters as much as how porous the electrode is. When fibers are lined up in-line, slow recirculating vortices sit in the gaps between neighbors and trap electrolyte that has already been stripped of silver ions, starving the fiber surfaces, especially at low flow rates (panel d). In staggered arrangements the electrolyte weaves between the fibers, keeping the surfaces supplied at every flow rate. As a result, staggered electrodes gave 4.9–8.9% higher peak power than in-line electrodes of the same porosity and were less sensitive to flow speed. Denser electrodes raised power only slightly but clogged 3–5 times faster.
 
 ## Publications
 
-*Coming soon.*
+1. Cross, N. R., Hall, D. M., Lvov, S. N., Logan, B. E., **Rau, M. J.** (2021). The Impact of Fiber Arrangement and Advective Transport in Porous Electrodes for Silver-Based Thermally Regenerated Batteries. *Electrochimica Acta*, 388, 138527. [doi:10.1016/j.electacta.2021.138527](https://doi.org/10.1016/j.electacta.2021.138527)
 
-## Team and support
+### Related research on thermally regenerative batteries
 
-*Coming soon.*
+1. Cross, N. R., **Rau, M. J.**, Gorski, C. A., Logan, B. E., Hall, D. M. (2024). Simulating Discharge Curves of an All-Aqueous TRAB to Identify Pathways for Improving System Performance. *Journal of the Electrochemical Society*, 171(4), 040547. [doi:10.1149/1945-7111/ad3ebb](https://doi.org/10.1149/1945-7111/ad3ebb)
+
+1. Cross, N. R., Vazquez-Sanchez, H., **Rau, M. J.**, Lvov, S. N., Hickner, M. A., Gorski, C. A., Nagaraja, S. S., Sarathy, S. M., Logan, B. E., Hall, D. M. (2023). Hydrocarbon-Based Membranes Cost-Effectively Manage Species Transport and Increase Performance in Thermally Regenerative Batteries. *Electrochimica Acta*, 467, 143090. [doi:10.1016/j.electacta.2023.143090](https://doi.org/10.1016/j.electacta.2023.143090)
+
+1. Cross, N. R., **Rau, M. J.**, Lvov, S. N., Gorski, C. A., Logan, B. E., Hall, D. M. (2023). System Efficiency and Power Assessment of the All-Aqueous Copper Thermally Regenerative Ammonia Battery. *Applied Energy*, 339, 120959. [doi:10.1016/j.apenergy.2023.120959](https://doi.org/10.1016/j.apenergy.2023.120959)
+
+1. Cross, N. R., **Rau, M. J.**, Lvov, S. N., Gorski, C. A., Logan, B. E., Hall, D. M. (2022). Power and Energy Capacity Tradeoffs in an All-Aqueous Copper Thermally Regenerative Ammonia Battery. *Journal of Power Sources*, 531, 231339. [doi:10.1016/j.jpowsour.2022.231339](https://doi.org/10.1016/j.jpowsour.2022.231339)
