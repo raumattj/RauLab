@@ -1,27 +1,47 @@
 ---
 title: "Marine particle collection for microbial power production"
-description: "Collecting sinking marine particles to feed microbial fuel cells that power ocean sensors."
+description: "Filter feeder-inspired collectors that harvest suspended ocean particles to fuel microbial fuel cells for ocean sensors (DARPA PODPower)."
 order: 1
 ---
 
 <!--
-HOW TO EDIT: replace each "Coming soon" line with text.
-Figures: save images in images/research/ and add them like this:
+HOW TO EDIT: change any text below. Figures live in images/research/ and are
+added like this:
 ![Caption text](../../images/research/my-figure.jpg)
+TODO: add the post-deployment photo at the end of the Overview section.
 -->
 
 ## Overview
 
-*Coming soon.*
+PODPower (Persistent Oceanographic Device Power) was a DARPA-funded effort, part of the BLUE program, to power ocean sensors using the microscopic organic matter suspended in seawater. Led by Prof. Stephanie Lansing at the University of Maryland, the team built a microbial fuel cell system that sits in the water column instead of on the seafloor. The system collects organic particles from tidal currents, concentrates them, ferments them into volatile fatty acids, and feeds those to the fuel cells. The integrated system was deployed off Lewes, Delaware in July 2026.
+
+Our group led the part of the project that collected and concentrated the organic matter, working with Battelle. Our contributions included:
+
+- Bio-inspired particle collectors modeled on the filtering structures of filter-feeding fish and mobula rays, designed with CFD and tested in our flume.
+- A full-size collector paired with a lamellar settling chamber, which collected 8–25 g of particles per hour without clogging in field trials at Lewes.
+- A press compactor that dewaters the collected particles into a pumpable slurry for the fermenter.
+- Transitioning the collectors, settling chambers and compactors into the deployed PODPower system.
 
 ## What we found
 
-*Coming soon.*
+Filter-feeding fish and rays catch particles far smaller than the gaps in their filters. Small vortices form between the ribs of their gill rakers and filter plates and steer particles along the rib surfaces instead of through the gaps. We used the same idea to collect particles without fine mesh screens, which clog quickly in the ocean. To compare rib designs quickly, we 3D-printed small coupons of three rib profiles and tracked particles moving past them in our flume. The measured particle paths matched our CFD predictions.
 
-## Publications
+![3D-printed coupons of the three rib profiles tested: a parallelogram profile (SD002), an airfoil profile, and a profile inspired by the filter plates of mobula rays.](../../images/research/podpower-rib-coupons.jpg){fig-alt="Three small 3D-printed test pieces, each with a row of black ribs: thick parallelograms, closely spaced airfoils, and thin angled plates inspired by mobula rays."}
 
-*Coming soon.*
+A good filter must hold on to particles while leaving open area for water to flow through. The airfoil and mobula ray profiles retained the most particles (74% and 72%), but the airfoil ribs left almost no open area. Weighting retention by porosity, the mobula ray-inspired and parallelogram profiles came out ahead and performed about equally.
+
+![Particle retention and porosity for the three rib profiles. Retention compares the particles entering the test section with those lost through the gaps between ribs; porosity is the open flow area between ribs. An ideal filter (top right) would retain every particle with no added flow resistance.](../../images/research/podpower-retention.jpg){fig-alt="Table and scatter plot of particle retention versus porosity for the parallelogram, airfoil and mobula ray rib profiles, compared with a solid cone and an ideal filter."}
+
+## Presentations
+
+1. Boulafentis, T., Tyagi, N., Janssen, N., **Rau, M. J.** (2026). Filter-Feeding Filtration Design for Organic Particle Collection from Oceanic Currents. *Ocean Sciences Meeting*, Glasgow, Scotland, February 2026.
+
+1. Boulafentis, T., Tyagi, N., Janssen, N., **Rau, M. J.** (2025). Filtration Design for Organic Particle Collection from Oceanic Currents. *APS Division of Fluid Dynamics Meeting*, Houston, TX, November 2025.
+
+1. Boulafentis, T., Tyagi, N., Janssen, N., **Rau, M. J.** (2025). Emulating Filter Feeding Structures in CFD to Efficiently Separate Oceanic Particles. *APS Division of Fluid Dynamics Meeting*, Houston, TX, November 2025.
+
+1. Boulafentis, T., Tyagi, N., Janssen, N., **Rau, M. J.** (2025). The Design of an Oceanic Particle Dewatering Device. *APS Division of Fluid Dynamics Meeting*, Houston, TX, November 2025 (poster).
 
 ## Team and support
 
-*Coming soon.*
+Theo Boulafentis (postdoctoral researcher), Nero Tyagi (graduate student) and Nathan Janssen (undergraduate student) carried out this work at GW, in collaboration with Battelle. The project was funded by DARPA through a subaward from the University of Maryland.
