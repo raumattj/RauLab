@@ -1,6 +1,6 @@
 ---
 title: "Bubble trapping in bluff body wakes"
-description: "Preferential concentration of bubbles in the wakes of bluff bodies in bubbly flows."
+description: "Why bubbles cluster in the wake behind a cylinder in bubbly flow, and the force balance that predicts when it happens."
 order: 2
 # Old address of this page, so existing links keep working
 aliases:
@@ -8,24 +8,31 @@ aliases:
 ---
 
 <!--
-HOW TO EDIT: replace each "Coming soon" line with text.
-Text from the old "Bubble Trapping in Cylinder Wakes" page can go here.
-Figures: save images in images/research/ and add them like this:
+HOW TO EDIT: change any text below. Figures live in images/research/ and are
+added like this:
 ![Caption text](../../images/research/my-figure.jpg)
 -->
 
 ## Overview
 
-*Coming soon.*
+When a bubbly liquid flows past a bluff body, such as the tubes in a heat exchanger or a chemical reactor, the bubbles do not stay evenly mixed. Under some conditions they gather into a dense cluster in the near wake behind the body. We studied this bubble trapping in an upward water channel, flowing bubbles of two sizes (3 mm and 0.5 mm) past a cylinder at Reynolds numbers from 100 to 3,000. Particle tracking, particle image velocimetry and particle shadow image velocimetry let us measure the motion of both the bubbles and the surrounding liquid in the wake.
+
+![Photographs of bubbles flowing upward past the cylinder (Re = 1,200) for (a) 3.5 mm, (b) 0.53 mm and (c) 0.48 mm bubbles. The smaller bubbles gather in a dense plume just downstream of the cylinder. Reproduced from Kim & Rau, *ASME Journal of Fluids Engineering* (2023).](../../images/research/bubble-trapping-photos.jpg){fig-alt="Three photographs of bubbles flowing past a cylinder; with smaller bubbles, a dark cluster of bubbles forms in the wake above the cylinder."}
 
 ## What we found
 
-*Coming soon.*
+![(a) Lift-to-drag ratio versus inertia-to-drag ratio for each flow condition, colored by the peak bubble concentration in the wake relative to the freestream (α~max~/α~∞~); circles are 3 mm bubbles and diamonds are 0.5 mm bubbles. (b) Peak wake bubble concentration against the combined trapping parameter. Reproduced from Kim & Rau, *International Journal of Multiphase Flow* (2024).](../../images/research/bubble-trapping-fig12.jpg){fig-alt="Two scatter plots: lift-to-drag versus inertia-to-drag ratio colored by peak void fraction ratio, and peak void fraction ratio rising with the combined trapping parameter for two bubble sizes."}
+
+Reynolds number alone could not predict when bubbles would be trapped. A force balance built from our measurements showed that added-mass, pressure-gradient and lift forces pull bubbles into the wake and slow them there, while drag works against trapping. We condensed this into two simple ratios, inertia-to-drag and lift-to-drag, that can be calculated from freestream conditions and the bubble and cylinder sizes. Bubbles become trapped when either ratio is large enough: once their sum passes about 1, the bubble concentration in the wake climbs to more than twice its freestream value. Lift is what traps the small bubbles, while larger bubbles need strong inertial forces.
 
 ## Publications
 
-*Coming soon.*
+1. Kim, D., **Rau, M. J.** (2024). A Phase-Resolved Force Analysis of Bubble Trapping Behind Cylinders in Liquid-Gas Flows. *International Journal of Multiphase Flow*, 170, 104631. [doi:10.1016/j.ijmultiphaseflow.2023.104631](https://doi.org/10.1016/j.ijmultiphaseflow.2023.104631)
 
-## Team and support
+### Related research on bubbly flows
 
-*Coming soon.*
+1. Kim, D., **Rau, M. J.** (2023). Characterization of Two-Phase Wakes in an Upward Adiabatic Liquid-Gas Flow Around a Cylinder. *ASME Journal of Fluids Engineering*, 145(8), 081402. [doi:10.1115/1.4062091](https://doi.org/10.1115/1.4062091)
+
+1. Kim, D., **Rau, M. J.** (2022). High-Speed Visualization of Bubble Trapping Wakes in Liquid-Gas Flow Around a Cylinder. *ASME Journal of Fluids Engineering*, 144(4), 040905. [doi:10.1115/1.4053572](https://doi.org/10.1115/1.4053572)
+
+1. Kim, D., **Rau, M. J.** (2020). Two-Phase Wakes in Adiabatic Liquid-Gas Flow around a Cylinder. *Proceedings of the ASME 2020 Fluids Engineering Division Summer Meeting*, July 2020, FEDSM2020-20279. [doi:10.1115/FEDSM2020-20279](https://doi.org/10.1115/FEDSM2020-20279)
