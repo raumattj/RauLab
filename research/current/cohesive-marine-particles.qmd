@@ -31,7 +31,7 @@ Aggregates did not simply snap when the shear peaked. They stretched and deforme
 
 ## Ongoing work
 
-![Prof. Rau deploying a turbulence microstructure profiler at sea with graduate students and postdocs from the group.](../../images/research/field-turbulence-profiler.jpg){fig-alt="Researchers in life jackets on the deck of a research vessel at sunset, lowering an instrument over the side on a boom." width="55%"}
+![Prof. Rau and a group of graduate students and postdocs deploying a turbulence microstructure profiler aboard the R/V *Hugh R. Sharp* in the NW Atlantic in April 2022.](../../images/research/field-turbulence-profiler.jpg){fig-alt="Researchers in life jackets on the deck of a research vessel at sunset, lowering an instrument over the side on a boom." width="55%"}
 
 **Phytoplankton stress and aggregation.** As part of the VIISTA1 and VIISTA2 cruises, part of an NSF-funded Growing Convergence Research project led by Prof. Kay Bidle at Rutgers, we are studying how the physiological state of diatoms shapes their aggregation. We measure oxidative stress, antioxidant activity and EPS production in diatoms from a natural bloom and from lab cultures, and compare them with aggregation rates measured in our tanks.
 
@@ -43,11 +43,9 @@ Together with our holographic imaging and turbulence measurements at sea, these 
 
 ## Publications
 
-1. Song, Y., Burd, A. B., **Rau, M. J.** (2023). The Deformation of Marine Snow Enables its Disaggregation in Simulated Oceanic Shear. *Frontiers in Marine Science*, 10, 1224518. [doi:10.3389/fmars.2023.1224518](https://doi.org/10.3389/fmars.2023.1224518)
-
-### Related research on aggregation and fragmentation
-
 1. Ziervogel, K., Sweet, J., Song, Y., Bretherton, L., **Rau, M. J.**, Quigg, A., Passow, U. (2025). Sink or Break: Oil Increases Resistance of Phytoplankton Aggregates to Fragmentation. *Limnology and Oceanography Letters*, 10(1), 73–81. [doi:10.1002/lol2.10454](https://doi.org/10.1002/lol2.10454)
+
+1. Song, Y., Burd, A. B., **Rau, M. J.** (2023). The Deformation of Marine Snow Enables its Disaggregation in Simulated Oceanic Shear. *Frontiers in Marine Science*, 10, 1224518. [doi:10.3389/fmars.2023.1224518](https://doi.org/10.3389/fmars.2023.1224518)
 
 1. Song, Y., **Rau, M. J.** (2022). A Novel Method to Study the Fragmentation Behavior of Marine Snow Aggregates in Controlled Shear Flow. *Limnology and Oceanography: Methods*, 20(10), 618–632. [doi:10.1002/lom3.10509](https://doi.org/10.1002/lom3.10509)
 
