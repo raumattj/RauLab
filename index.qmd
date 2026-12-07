@@ -1,5 +1,7 @@
 ---
 pagetitle: "Rau Lab"
+# Dark home page: the video fills the whole background (styles in styles.scss, "Home page")
+body-classes: home-page
 # NEWS is turned off. To show the latest news on the home page again, remove the "# "
 # from the start of the 10 listing lines below, and remove the <!-- and --> around
 # the "Latest news" section at the bottom of this file. (See also news/_metadata.yml.)
