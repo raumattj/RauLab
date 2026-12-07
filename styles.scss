@@ -90,6 +90,60 @@ a:hover { text-decoration-color: $chlorophyll; }
   margin-top: 1.75rem;
 }
 
+// ---- Home page: video behind the whole page, white text ----
+// To go back to a plain light home page, delete "body-classes: home-page" in index.qmd.
+// To use plain black instead of the video, change "display: block" to "display: none"
+// in the .hero-video rule just below.
+$home-bg: #05090c;   // near-black, shown while the video loads or if it can't play
+
+body.home-page {
+  background: $home-bg;
+  color: #e8eff0;
+
+  // Video fixed to the window, behind everything
+  .hero-video {
+    display: block;
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -2;
+  }
+  // Dark wash over the video so text stays readable (raise 0.6 to darken)
+  &::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 12, 18, 0.6);
+    z-index: -1;
+    pointer-events: none;
+  }
+  // The hero is no longer a box: just big text on the video
+  .hero {
+    position: static;
+    background: none;
+    isolation: auto;
+    overflow: visible;
+    padding: clamp(3rem, 12vh, 8rem) 0 clamp(1.5rem, 5vh, 3rem);
+    margin: 0 0 1.5rem;
+  }
+  .hero::before { display: none; }
+
+  h1, h2, h3, h4 { color: #ffffff; }
+  p, li { color: #e8eff0; }
+  .hero p { color: #d4e3e5; }
+  main a { color: #8fd0d9; }
+  main a:hover { color: #ffffff; }
+
+  // Footer sits on the dark background too
+  .nav-footer, .page-footer { background: transparent; color: #b9c9cc; border-top-color: rgba(255, 255, 255, 0.15); }
+  .nav-footer a { color: #b9c9cc; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.home-page .hero-video { display: none; }   // motion off: plain dark background
+}
+
 // ---- People ----
 .person {
   display: grid;
