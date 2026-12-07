@@ -15,11 +15,13 @@ added like this:
 
 ## Overview
 
-Marine snow, made of phytoplankton, detritus and sticky extracellular polymeric substances (EPS) clumped together, carries carbon from the surface ocean to the deep sea. How fast it sinks depends on its size, which is set by a balance between particles sticking together (aggregation) and turbulence pulling them apart (fragmentation). Understanding that balance is the core of our group's research, and we study it both in the laboratory and in the field. In the lab, we culture our own marine phytoplankton, form aggregates from them, and track how they deform and break in controlled shear flows. At sea, we relate aggregation rates to phytoplankton health and particle size to turbulence, using an in-situ digital inline holographic camera and a turbulence microstructure profiler.
+Marine snow, made of phytoplankton, detritus and sticky extracellular polymeric substances (EPS) clumped together, carries carbon from the surface ocean to the deep sea. How fast it sinks depends on its content, morphology and size, which is set by a balance between particles sticking together (aggregation) and turbulence pulling them apart (fragmentation). Understanding that balance is the core of our group's research, and we study it both in the laboratory and in the field. In the lab, we culture our own marine phytoplankton, form aggregates from them, and track how they deform and break in controlled shear flows. At sea, we relate aggregation rates to phytoplankton health and particle size to turbulence, using an in-situ digital inline holographic camera and a turbulence microstructure profiler.
+
+![Our roller tank facility during an aggregation experiment with cultured phytoplankton. The yellow-green flecks are marine snow aggregates forming in the rotating tank.](../../images/research/roller-tank-aggregation.jpg){fig-alt="Top view of a circular tank filled with water and many small yellow-green phytoplankton aggregates, with a few larger clumps near the edge." width="50%"}
 
 ## What we found
 
-We formed aggregates from two cultured diatoms and from microplastic beads, then tracked hundreds of thousands of them in a tank that produces ocean-like shear. Diatom aggregates broke apart at shear rates below 0.1 s^-1^, comparable to typical turbulence levels in the open ocean. Larger aggregates were weaker, following a power law set by their fractal structure.
+In our work published in 2023, we formed aggregates from two cultured diatoms and from microplastic beads, then tracked hundreds of thousands of them in a tank that produces ocean-like shear. Diatom aggregates broke apart at shear rates below 0.1 s^-1^, comparable to typical turbulence levels in the open ocean. Larger aggregates were weaker, following a power law set by their fractal structure.
 
 ![Shear rate at breakup versus aggregate size for diatom (*Skeletonema grethae*, *Odontella aurita*) and polystyrene aggregates from our tank experiments, compared with earlier studies. The shaded area marks the range of shear produced in the tank; the right axis gives the equivalent turbulent dissipation rate. Reproduced from Song, Burd & Rau, *Frontiers in Marine Science* (2023), under a CC BY license.](../../images/research/marine-snow-breakup-shear.jpg){fig-alt="Log-log plot of shear rate at breakup against aggregate diameter, with diatom and polystyrene aggregates from this work breaking at low shear rates compared with earlier literature values."}
 
@@ -29,9 +31,13 @@ Aggregates did not simply snap when the shear peaked. They stretched and deforme
 
 ## Ongoing work
 
+![Prof. Rau deploying a turbulence microstructure profiler at sea with graduate students and postdocs from the group.](../../images/research/field-turbulence-profiler.jpg){fig-alt="Researchers in life jackets on the deck of a research vessel at sunset, lowering an instrument over the side on a boom." width="55%"}
+
 **Phytoplankton stress and aggregation.** As part of the VIISTA1 and VIISTA2 cruises, part of an NSF-funded Growing Convergence Research project led by Prof. Kay Bidle at Rutgers, we are studying how the physiological state of diatoms shapes their aggregation. We measure oxidative stress, antioxidant activity and EPS production in diatoms from a natural bloom and from lab cultures, and compare them with aggregation rates measured in our tanks.
 
 **Measuring breakup in situ.** We developed the in-situ disaggregation system (iDAS), which draws seawater through a tube at controlled levels of turbulence while a particle sizer records how the size distribution shifts toward smaller fragments as aggregates break apart (Ackleson & Rau, 2020).
+
+**Digital inline holography.** We are working to improve the capabilities and accuracy of submersible digital inline holographic cameras for the marine environment. This starts with intercalibrating these instruments against other image-based particle measurements, and targets processing and hardware improvements for the next generation of particle quantification.
 
 Together with our holographic imaging and turbulence measurements at sea, these efforts aim to explain how phytoplankton physiology, EPS and turbulence set the size, and ultimately the fate, of marine particles.
 
