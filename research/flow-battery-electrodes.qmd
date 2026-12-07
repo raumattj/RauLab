@@ -1,7 +1,0 @@
----
-title: "Electrode design for thermally regenerative flow batteries"
-description: "Experimental and numerical work to make thermally regenerative batteries economically competitive."
-order: 3
----
-
-<!-- TODO: paste the text and figures from the old "Electrode Design Considerations for Thermally-Regenerated Flow Batteries" page. -->

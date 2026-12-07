@@ -1,0 +1,31 @@
+---
+title: "Cohesive marine particles"
+description: "How marine aggregates (marine snow) form, deform and fragment in the ocean, and what that means for carbon export."
+order: 1
+# Old address of this page, so existing links keep working
+aliases:
+  - ../marine-particle-disaggregation.html
+---
+
+<!--
+HOW TO EDIT: replace each "Coming soon" line with text.
+Figures: save images in images/research/ and add them like this:
+![Caption text](../../images/research/aggregate-breakup.jpg)
+Text from the old "Marine Particle Disaggregation" page can go here too.
+-->
+
+## Overview
+
+*Coming soon.*
+
+## Approach
+
+*Coming soon.*
+
+## Selected publications
+
+*Coming soon.*
+
+## Team and support
+
+*Coming soon.*

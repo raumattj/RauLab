@@ -8,7 +8,7 @@ project:
   # Files Quarto should turn into web pages (README stays out of the site)
   render:
     - "*.qmd"
-    - "research/*.qmd"
+    - "research/**/*.qmd"
     - "news/**/*.qmd"
 
 website:

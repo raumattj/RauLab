@@ -1,0 +1,32 @@
+---
+title: "Electrode design for thermally regenerative flow batteries"
+description: "Experimental and numerical work to make thermally regenerative batteries economically competitive."
+order: 3
+# Old address of this page, so existing links keep working
+aliases:
+  - ../flow-battery-electrodes.html
+---
+
+<!--
+HOW TO EDIT: replace each "Coming soon" line with text.
+Text from the old "Electrode Design Considerations for Thermally-Regenerated
+Flow Batteries" page can go here.
+Figures: save images in images/research/ and add them like this:
+![Caption text](../../images/research/my-figure.jpg)
+-->
+
+## Overview
+
+*Coming soon.*
+
+## What we found
+
+*Coming soon.*
+
+## Publications
+
+*Coming soon.*
+
+## Team and support
+
+*Coming soon.*
