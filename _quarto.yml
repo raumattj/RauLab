@@ -25,8 +25,22 @@ website:
       #   text: News
       - href: people.qmd
         text: People
-      - href: research/index.qmd
-        text: Research
+      # Research dropdown: add or move a project here when you add or move its file
+      - text: Research
+        menu:
+          - href: research/index.qmd
+            text: All research
+          - text: "---"
+          - text: Current research
+          - href: research/current/cohesive-marine-particles.qmd
+          - href: research/current/viscoelastic-particle-dynamics.qmd
+          - href: research/current/marine-biofilms.qmd
+          - href: research/current/microalgae-harvesting.qmd
+          - text: "---"
+          - text: Previous research
+          - href: research/previous/marine-particle-collection-microbial-power.qmd
+          - href: research/previous/bubble-trapping-bluff-body-wakes.qmd
+          - href: research/previous/flow-battery-electrodes.qmd
       - href: publications.qmd
         text: Publications
       - href: videos.qmd
