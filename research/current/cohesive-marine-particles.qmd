@@ -1,6 +1,6 @@
 ---
 title: "Cohesive marine particles"
-description: "How marine aggregates (marine snow) form, deform and fragment in the ocean, and what that means for carbon export."
+description: "How marine snow forms and breaks apart, from cultured phytoplankton in the lab to holographic and turbulence measurements at sea."
 order: 1
 # Old address of this page, so existing links keep working
 aliases:
@@ -8,24 +8,47 @@ aliases:
 ---
 
 <!--
-HOW TO EDIT: replace each "Coming soon" line with text.
-Figures: save images in images/research/ and add them like this:
-![Caption text](../../images/research/aggregate-breakup.jpg)
-Text from the old "Marine Particle Disaggregation" page can go here too.
+HOW TO EDIT: change any text below. Figures live in images/research/ and are
+added like this:
+![Caption text](../../images/research/my-figure.jpg)
 -->
 
 ## Overview
 
-*Coming soon.*
+Marine snow, made of phytoplankton, detritus and sticky extracellular polymeric substances (EPS) clumped together, carries carbon from the surface ocean to the deep sea. How fast it sinks depends on its size, which is set by a balance between particles sticking together (aggregation) and turbulence pulling them apart (fragmentation). Understanding that balance is the core of our group's research, and we study it both in the laboratory and in the field. In the lab, we culture our own marine phytoplankton, form aggregates from them, and track how they deform and break in controlled shear flows. At sea, we relate aggregation rates to phytoplankton health and particle size to turbulence, using an in-situ digital inline holographic camera and a turbulence microstructure profiler.
 
-## Approach
+## What we found
 
-*Coming soon.*
+We formed aggregates from two cultured diatoms and from microplastic beads, then tracked hundreds of thousands of them in a tank that produces ocean-like shear. Diatom aggregates broke apart at shear rates below 0.1 s^-1^, comparable to typical turbulence levels in the open ocean. Larger aggregates were weaker, following a power law set by their fractal structure.
 
-## Selected publications
+![Shear rate at breakup versus aggregate size for diatom (*Skeletonema grethae*, *Odontella aurita*) and polystyrene aggregates from our tank experiments, compared with earlier studies. The shaded area marks the range of shear produced in the tank; the right axis gives the equivalent turbulent dissipation rate. Reproduced from Song, Burd & Rau, *Frontiers in Marine Science* (2023), under a CC BY license.](../../images/research/marine-snow-breakup-shear.jpg){fig-alt="Log-log plot of shear rate at breakup against aggregate diameter, with diatom and polystyrene aggregates from this work breaking at low shear rates compared with earlier literature values."}
 
-*Coming soon.*
+Aggregates did not simply snap when the shear peaked. They stretched and deformed under sustained shear, which weakened them, so the total stress they had experienced over time controlled when they broke. This gradual weakening is what allows marine snow to fragment even in calm ocean conditions.
 
-## Team and support
+![A *Skeletonema grethae* aggregate tracked through a breakup event: (E) the shear rate it experienced and (F) its length over time, with images at the marked times. The aggregate stretches and finally splits in two. Reproduced from Song, Burd & Rau, *Frontiers in Marine Science* (2023), under a CC BY license.](../../images/research/marine-snow-breakup-timeseries.jpg){fig-alt="Time series of shear rate and aggregate length for one diatom aggregate, with image snapshots showing it elongating and splitting into two pieces." width="70%"}
 
-*Coming soon.*
+## Ongoing work
+
+**Phytoplankton stress and aggregation.** As part of the VIISTA1 and VIISTA2 cruises, part of an NSF-funded Growing Convergence Research project led by Prof. Kay Bidle at Rutgers, we are studying how the physiological state of diatoms shapes their aggregation. We measure oxidative stress, antioxidant activity and EPS production in diatoms from a natural bloom and from lab cultures, and compare them with aggregation rates measured in our tanks.
+
+**Measuring breakup in situ.** We developed the in-situ disaggregation system (iDAS), which draws seawater through a tube at controlled levels of turbulence while a particle sizer records how the size distribution shifts toward smaller fragments as aggregates break apart (Ackleson & Rau, 2020).
+
+Together with our holographic imaging and turbulence measurements at sea, these efforts aim to explain how phytoplankton physiology, EPS and turbulence set the size, and ultimately the fate, of marine particles.
+
+## Publications
+
+1. Song, Y., Burd, A. B., **Rau, M. J.** (2023). The Deformation of Marine Snow Enables its Disaggregation in Simulated Oceanic Shear. *Frontiers in Marine Science*, 10, 1224518. [doi:10.3389/fmars.2023.1224518](https://doi.org/10.3389/fmars.2023.1224518)
+
+### Related research on aggregation and fragmentation
+
+1. Ziervogel, K., Sweet, J., Song, Y., Bretherton, L., **Rau, M. J.**, Quigg, A., Passow, U. (2025). Sink or Break: Oil Increases Resistance of Phytoplankton Aggregates to Fragmentation. *Limnology and Oceanography Letters*, 10(1), 73–81. [doi:10.1002/lol2.10454](https://doi.org/10.1002/lol2.10454)
+
+1. Song, Y., **Rau, M. J.** (2022). A Novel Method to Study the Fragmentation Behavior of Marine Snow Aggregates in Controlled Shear Flow. *Limnology and Oceanography: Methods*, 20(10), 618–632. [doi:10.1002/lom3.10509](https://doi.org/10.1002/lom3.10509)
+
+1. Ackleson, S. G., **Rau, M. J.** (2020). A Method to Measure Marine Particle Aggregate Disruption In Situ. *Limnology and Oceanography: Methods*, 18(11), 644–655. [doi:10.1002/lom3.10391](https://doi.org/10.1002/lom3.10391) (open access)
+
+1. Song, Y., **Rau, M. J.** (2020). Disruption Behavior of Aggregates in a Rotating/Oscillating Cylindrical Tank and Implications for Particle Transport in the Ocean. *Proceedings of the ASME 2020 Fluids Engineering Division Summer Meeting*, July 2020, FEDSM2020-20237. [doi:10.1115/FEDSM2020-20237](https://doi.org/10.1115/FEDSM2020-20237)
+
+1. Song, Y., **Rau, M. J.** (2019). Characterization of Aggregate Disruption using Organic Marine Particles and Particle Tracking Measurements in Rotating/Oscillating Aggregation Tanks. *Proceedings of the ASME-JSME-KSME 2019 Joint Fluids Engineering Conference*, San Francisco, CA, July 2019, AJKFLUIDS2019-5499. [doi:10.1115/AJKFluids2019-5499](https://doi.org/10.1115/AJKFluids2019-5499)
+
+1. **Rau, M. J.**, Ackleson, S. G., Smith, G. B. (2018). Effects of Turbulent Aggregation on Clay Floc Breakup and Implications for the Oceanic Environment. *PLoS ONE*, 13(12), e0207809. [doi:10.1371/journal.pone.0207809](https://doi.org/10.1371/journal.pone.0207809) (open access)
