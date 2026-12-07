@@ -1,0 +1,31 @@
+---
+title: "Bubble trapping in bluff body wakes"
+description: "Preferential concentration of bubbles in the wakes of bluff bodies in bubbly flows."
+order: 2
+# Old address of this page, so existing links keep working
+aliases:
+  - ../bubble-trapping-cylinder-wakes.html
+---
+
+<!--
+HOW TO EDIT: replace each "Coming soon" line with text.
+Text from the old "Bubble Trapping in Cylinder Wakes" page can go here.
+Figures: save images in images/research/ and add them like this:
+![Caption text](../../images/research/my-figure.jpg)
+-->
+
+## Overview
+
+*Coming soon.*
+
+## What we found
+
+*Coming soon.*
+
+## Publications
+
+*Coming soon.*
+
+## Team and support
+
+*Coming soon.*

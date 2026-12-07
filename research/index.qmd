@@ -1,12 +1,33 @@
 ---
 title: "Research"
+# Two lists on this page: one for current projects, one for previous ones.
+# To add a project, put a new .qmd file in research/current/ or research/previous/.
+# To retire a project, move its file from current/ to previous/ (and set its "order").
 listing:
-  contents: "*.qmd"
-  type: default
-  sort: "order"
-  fields: [title, description]
-  sort-ui: false
-  filter-ui: false
+  - id: current-projects
+    contents: "current/*.qmd"
+    type: default
+    sort: "order"
+    fields: [title, description]
+    sort-ui: false
+    filter-ui: false
+  - id: previous-projects
+    contents: "previous/*.qmd"
+    type: default
+    sort: "order"
+    fields: [title, description]
+    sort-ui: false
+    filter-ui: false
 ---
 
-Our work spans fluid mechanics, interfacial physics, materials, biology, and oceanography. Current and past projects:
+Our work spans fluid mechanics, interfacial physics, materials, biology, and oceanography.
+
+## Current research
+
+::: {#current-projects}
+:::
+
+## Previous research
+
+::: {#previous-projects}
+:::

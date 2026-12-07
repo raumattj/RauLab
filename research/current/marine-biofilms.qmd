@@ -1,0 +1,27 @@
+---
+title: "Marine biofilms"
+description: "How benthic diatom biofilm communities grow and respond to flow."
+order: 3
+---
+
+<!--
+HOW TO EDIT: replace each "Coming soon" line with text.
+Figures: save images in images/research/ and add them like this:
+![Caption text](../../images/research/my-figure.jpg)
+-->
+
+## Overview
+
+*Coming soon.*
+
+## Approach
+
+*Coming soon.*
+
+## Selected publications
+
+*Coming soon.*
+
+## Team and support
+
+*Coming soon.*
