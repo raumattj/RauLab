@@ -8,7 +8,6 @@ order: 1
 HOW TO EDIT: change any text below. Figures live in images/research/ and are
 added like this:
 ![Caption text](../../images/research/my-figure.jpg)
-TODO: add the post-deployment photo at the end of the Overview section.
 -->
 
 ## Overview
@@ -22,6 +21,12 @@ Our group led the part of the project that collected and concentrated the organi
 - A press compactor that dewaters the collected particles into a pumpable slurry for the fermenter.
 - Transitioning the collectors, settling chambers and compactors into the deployed PODPower system.
 
+::: {layout-ncol=2}
+![The integrated PODPower system being deployed at Lewes, Delaware in July 2026. Our two collector cones sit at either end of the top of the frame.](../../images/research/podpower-deployment-2026.jpg){fig-alt="A crane lifts a large instrument frame with a black ribbed collector cone at each end of its top, while two people work beside it on a dock."}
+
+![One of the collectors after it was retrieved in August 2026, following 30 days of testing in the water.](../../images/research/podpower-collector-retrieved.jpg){fig-alt="Close-up of a ribbed cone-shaped collector covered in marine growth after a month underwater."}
+:::
+
 ## What we found
 
 Filter-feeding fish and rays catch particles far smaller than the gaps in their filters. Small vortices form between the ribs of their gill rakers and filter plates and steer particles along the rib surfaces instead of through the gaps. We used the same idea to collect particles without fine mesh screens, which clog quickly in the ocean. To compare rib designs quickly, we 3D-printed small coupons of three rib profiles and tracked particles moving past them in our flume. The measured particle paths matched our CFD predictions.
@@ -34,13 +39,13 @@ A good filter must hold on to particles while leaving open area for water to flo
 
 ## Presentations
 
-1. Boulafentis, T., Tyagi, N., Janssen, N., **Rau, M. J.** (2026). Filter-Feeding Filtration Design for Organic Particle Collection from Oceanic Currents. *Ocean Sciences Meeting*, Glasgow, Scotland, February 2026.
+1. Boulafentis, T., Tyagi, N., Janssen, N. J., **Rau, M. J.** (2026). Filter-Feeding Filtration Design for Organic Particle Collection from Oceanic Currents. *Ocean Sciences Meeting*, Glasgow, Scotland, February 2026.
 
-1. Boulafentis, T., Tyagi, N., Janssen, N., **Rau, M. J.** (2025). Filtration Design for Organic Particle Collection from Oceanic Currents. *APS Division of Fluid Dynamics Meeting*, Houston, TX, November 2025.
+1. Boulafentis, T., Tyagi, N., Janssen, N. J., **Rau, M. J.** (2025). Filtration Design for Organic Particle Collection from Oceanic Currents. *APS Division of Fluid Dynamics Meeting*, Houston, TX, November 2025.
 
-1. Boulafentis, T., Tyagi, N., Janssen, N., **Rau, M. J.** (2025). Emulating Filter Feeding Structures in CFD to Efficiently Separate Oceanic Particles. *APS Division of Fluid Dynamics Meeting*, Houston, TX, November 2025.
+1. Tyagi, N., Boulafentis, T., Janssen, N. J., **Rau, M. J.** (2025). Emulating Filter Feeding Structures in CFD to Efficiently Separate Oceanic Particles. *APS Division of Fluid Dynamics Meeting*, Houston, TX, November 2025.
 
-1. Boulafentis, T., Tyagi, N., Janssen, N., **Rau, M. J.** (2025). The Design of an Oceanic Particle Dewatering Device. *APS Division of Fluid Dynamics Meeting*, Houston, TX, November 2025 (poster).
+1. Janssen, N. J., Boulafentis, T., Tyagi, N., **Rau, M. J.** (2025). The Design of an Oceanic Particle Dewatering Device. *APS Division of Fluid Dynamics Meeting*, Houston, TX, November 2025 (poster).
 
 ## Team and support
 
