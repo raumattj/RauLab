@@ -26,8 +26,8 @@ website:
       # NEWS is turned off: see news/_metadata.yml to turn it back on.
       # - href: news/index.qmd
       #   text: News
-      - href: people.qmd
-        text: People
+      - href: team.qmd
+        text: Team
       # Research dropdown: add or move a project here when you add or move its file
       - text: Research
         menu:

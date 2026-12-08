@@ -1,5 +1,8 @@
 ---
-title: "People"
+title: "Team"
+# Old address of this page, so existing links keep working
+aliases:
+  - people.html
 ---
 
 <!--

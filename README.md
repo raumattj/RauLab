@@ -9,7 +9,7 @@ Every push to `main` rebuilds and publishes the site automatically.
 |-----------------------------|----------------------------------------|
 | Home page text              | `index.qmd`                            |
 | Add a news item             | new file in `news/posts/`              |
-| People / alumni             | `people.qmd` (photos in `images/people/`) |
+| Team / alumni               | `team.qmd` (photos in `images/people/`) |
 | Research projects           | files in `research/current/` and `research/previous/` |
 | Publications                | `publications.qmd`                     |
 | Videos                      | `videos.qmd`                           |
