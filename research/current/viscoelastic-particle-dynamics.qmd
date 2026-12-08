@@ -1,27 +1,36 @@
 ---
 title: "Viscoelastic particle dynamics"
-description: "How soft, viscoelastic particles move, deform and interact in flow."
+description: "How soft, gel-like particles that mimic the sticky polymers in marine snow deform as they sink, and how that changes their settling speed."
 order: 2
 ---
 
 <!--
-HOW TO EDIT: replace each "Coming soon" line with text.
-Figures: save images in images/research/ and add them like this:
+HOW TO EDIT: change any text below. Figures live in images/research/ and are
+added like this:
 ![Caption text](../../images/research/my-figure.jpg)
+Videos (.mp4) also go in images/research/; see the <video> block below.
 -->
 
 ## Overview
 
-*Coming soon.*
+Marine snow is held together by extracellular polymeric substances (EPS), transparent, gel-like polymers produced by phytoplankton and bacteria. EPS is soft and viscoelastic, so marine snow can stretch and change shape as it sinks. Though recent work has shown that EPS can noticeably slow particle settling velocity, we still don't really understand how these polymer hydrogels modify soft particle flow dynamics. Most settling models treat particles as rigid solids. We are studying how deformable, viscoelastic particles settle differently from solid ones, using drops of xanthan gum, a natural polysaccharide, as a controllable stand-in for EPS. We release drops of different sizes and polymer concentrations into still water and track their speed and shape in 3D with a pair of cameras.
 
-## Approach
+## Early results
 
-*Coming soon.*
+```{=html}
+<figure class="figure">
+  <video autoplay muted loop playsinline preload="metadata"
+         poster="../../images/research/xanthan-drop-settling-poster.jpg"
+         style="width: 100%; height: auto; border-radius: 4px;"
+         aria-label="Two camera views of a dark, dyed xanthan gum drop sinking, flattening at the bottom and trailing a hollow, dome-shaped wake behind it.">
+    <source src="../../images/research/xanthan-drop-settling.mp4" type="video/mp4">
+  </video>
+  <figcaption class="figure-caption">A 500 µL drop of xanthan gum solution (1.25 g/L) settling through water, seen by two cameras and shown at 3× real time. The drop flattens as it falls and a hollow cap forms behind it.</figcaption>
+</figure>
+```
 
-## Selected publications
+This work is still in its early stages. So far, the gel drops settle up to about 45% slower than rigid spheres of the same volume. Drops with lower polymer concentrations flatten as they fall and develop a hollow cap at their rear, while more concentrated drops keep their shape. We are now working to connect this deformation to the rheology of the gel.
 
-*Coming soon.*
+## Presentations
 
-## Team and support
-
-*Coming soon.*
+1. Boulafentis, T., Bera, S., Li, D., Bulusu, K., **Rau, M. J.** (2026). Deformation and Settling of Viscoelastic Analogues of Marine Snow Aggregate. *APS Division of Fluid Dynamics Meeting*, November 2026.
