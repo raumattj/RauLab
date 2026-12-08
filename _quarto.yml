@@ -5,6 +5,9 @@ project:
   resources:
     - "images/hero-video.mp4"
     - "images/hero-poster.jpg"
+    # Videos on research pages (put .mp4 files in images/research/)
+    - "images/research/*.mp4"
+    - "images/research/*-poster.jpg"
   # Files Quarto should turn into web pages (README stays out of the site)
   render:
     - "*.qmd"
