@@ -13,7 +13,7 @@ Videos (.mp4) also go in images/research/; see the <video> block below.
 
 ## Overview
 
-Marine snow is held together by extracellular polymeric substances (EPS), transparent, gel-like polymers produced by phytoplankton and bacteria. EPS is soft and viscoelastic, so marine snow can stretch and change shape as it sinks. Though recent work has shown that EPS can noticeably slow particle settling velocity, we still don't really understand how these polymer hydrogels modify soft particle flow dynamics. Most settling models, however, treat particles as rigid solids. We are studying how deformable, viscoelastic particles settle differently from solid ones, using drops of xanthan gum, a natural polysaccharide, as a controllable stand-in for EPS. We release drops of different sizes and polymer concentrations into still water and track their speed and shape in 3D with a pair of cameras.
+Marine snow is held together by extracellular polymeric substances (EPS), transparent, gel-like polymers produced by phytoplankton and bacteria. EPS is soft and viscoelastic, so marine snow can stretch and change shape as it sinks. Though recent work has shown that EPS can noticeably slow particle settling velocity, we still don't really understand how these polymer hydrogels modify soft particle flow dynamics. Most settling models treat particles as rigid solids. We are studying how deformable, viscoelastic particles settle differently from solid ones, using drops of xanthan gum, a natural polysaccharide, as a controllable stand-in for EPS. We release drops of different sizes and polymer concentrations into still water and track their speed and shape in 3D with a pair of cameras.
 
 ## Early results
 
