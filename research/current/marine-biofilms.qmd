@@ -1,27 +1,64 @@
 ---
 title: "Marine biofilms"
-description: "How benthic diatom biofilm communities grow and respond to flow."
+description: "How biofilms of diatoms and algae, the soft fouling on ship hulls, change with the conditions and surfaces they grow on."
 order: 3
 ---
 
 <!--
-HOW TO EDIT: replace each "Coming soon" line with text.
-Figures: save images in images/research/ and add them like this:
+HOW TO EDIT: change any text below. Figures live in images/research/ and are
+added like this:
 ![Caption text](../../images/research/my-figure.jpg)
+Videos (.mp4) also go in images/research/; see the <video> block below.
 -->
 
 ## Overview
 
-*Coming soon.*
+Any surface left in seawater is soon colonized by a biofilm: a slimy layer of bacteria, diatoms and algae held together by the extracellular polymeric substances (EPS) they secrete. On ship hulls and other underwater structures, this "soft fouling" adds drag and noise. Unlike a hard, rough surface, a biofilm is alive, soft and deformable. Its structure and mechanical properties depend on which organisms are in it, how old it is, the conditions it grows under and the surface it grows on. These dependencies are still poorly understood, which makes it hard to predict how a fouled surface will interact with the flow over it.
+
+Our group grows marine biofilms in the lab and measures how their chemical and physical properties change as their growth environment and the surfaces they colonize are changed. This work is part of a multi-university Multidisciplinary University Research Initiative (MURI) funded by the Office of Naval Research, which brings together biology, materials science, fluid dynamics and acoustics to study turbulent flow over soft fouling.
 
 ## Approach
 
-*Coming soon.*
+We grow biofilms of benthic (surface-dwelling) diatoms and filamentous algae, focusing for now on the diatom *Navicula* and the green fouling alga *Ulva linza*, both common colonizers of submerged surfaces. Benthic diatoms are single-celled algae with glass-like silica walls that live attached to surfaces rather than drifting in the water.
 
-## Selected publications
+![A single cell of the benthic diatom *Navicula salinicola*.](../../images/research/nsalinicola-cell.jpg){width=40% fig-alt="Light micrograph of a single slender, boat-shaped diatom cell about 30 micrometers long, with a 10 micrometer scale bar."}
 
-*Coming soon.*
+Our work includes:
+
+- **Building complexity step by step.** We start with single-species cultures, then move to communities of two organisms, such as a diatom with a bacterium, and eventually to wild biofilms collected from the field.
+- **Controlling how biofilms grow.** We vary environmental conditions such as temperature, salinity and flow speed, along with the surface being colonized (its material, coating and stiffness), to see how each one shapes the biofilm.
+- **Characterizing what grows.** We measure biofilm thickness, roughness and structure, the chemical makeup of the EPS matrix, and, with our collaborators, the biofilm's mechanical properties.
+- **Growing biofilms where they will be tested.** We are building centimeter-scale channels where biofilms grow under flow, so they can be tested without first being moved and disturbed.
+- **Making biofilms reproducible.** Living surfaces are inherently variable, so we are developing standard protocols for culturing and handling that let partner labs grow comparable biofilms.
+
+## A closer look at *Navicula salinicola*
+
+![A 15-day-old *N. salinicola* culture stained with Alcian blue, which colors the acidic polysaccharides in EPS blue. Cells gather into clusters that sit within large patches of secreted EPS.](../../images/research/nsalinicola-alcian-blue.jpg){fig-alt="Light micrograph of many small golden-brown diatom cells, with several dense clusters of cells embedded in large blue-stained patches of EPS."}
+
+As *N. salinicola* grows, its cells cluster together, and these clusters line up with large patches of the EPS the cells secrete. Staining the EPS lets us see where this sticky matrix builds up and how it holds cells together, which is the first step toward a biofilm.
+
+*Navicula* is also motile. It glides across surfaces by secreting EPS through a slit in its silica wall, called the raphe, attaching it to the surface and pulling itself along. Because gliding uses the same adhesive machinery that anchors the biofilm, we track individual cells in time-lapse images of growing biofilms. This gives us a non-destructive way to follow the cells' adhesive activity over time.
+
+```{=html}
+<figure class="figure">
+  <video autoplay muted loop playsinline preload="metadata"
+         poster="../../images/research/nsalinicola-gliding-poster.jpg"
+         style="width: 100%; height: auto; border-radius: 4px;"
+         aria-label="Time-lapse of many small diatom cells on a light background, each outlined in color and leaving a colored trail as it glides across the surface.">
+    <source src="../../images/research/nsalinicola-gliding.mp4" type="video/mp4">
+  </video>
+  <figcaption class="figure-caption">Time-lapse of <em>N. salinicola</em> cells gliding on a fresh surface, with each cell detected and tracked automatically. Colors only help tell individual cells and their trails apart.</figcaption>
+</figure>
+```
 
 ## Team and support
 
-*Coming soon.*
+This research is part of the ONR MURI *Biology, Fluid Dynamics and Noise of Turbulent Flow Over Soft Fouling and Compliant Surfaces* (award N00014-26-1-2106), led by William Devenport at Virginia Tech. Our group leads the biofilm growth and analysis work together with:
+
+- **Cornell University:** Rong Yang (synthetic biofilms and surface chemistry)
+- **Georgetown University:** Daniel Blair (biofilm mechanics, rheology and boundary stress microscopy)
+- **Virginia Tech:** William Devenport, Olivier Coutier-Delgosha and Todd Lowe (flow testing and instrumentation)
+- **U.S. Naval Academy:** Michael Schultz (boundary-layer testing of fouled surfaces)
+- **George Washington University:** Philippe Bardet (flow facilities and near-wall flow measurement)
+
+In our group, this work is carried out by Dr. David Fierli and Prof. Matthew Rau.
