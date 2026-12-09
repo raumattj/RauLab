@@ -53,12 +53,4 @@ As *N. salinicola* grows, its cells cluster together, and these clusters line up
 
 ## Team and support
 
-This research is part of the ONR MURI *Biology, Fluid Dynamics and Noise of Turbulent Flow Over Soft Fouling and Compliant Surfaces* (award N00014-26-1-2106), led by William Devenport at Virginia Tech. Our group leads the biofilm growth and analysis work together with:
-
-- **Cornell University:** Rong Yang (synthetic biofilms and surface chemistry)
-- **Georgetown University:** Daniel Blair (biofilm mechanics, rheology and boundary stress microscopy)
-- **Virginia Tech:** William Devenport, Olivier Coutier-Delgosha and Todd Lowe (flow testing and instrumentation)
-- **U.S. Naval Academy:** Michael Schultz (boundary-layer testing of fouled surfaces)
-- **George Washington University:** Philippe Bardet (flow facilities and near-wall flow measurement)
-
-In our group, this work is carried out by Dr. David Fierli and Prof. Matthew Rau.
+This research is funded by ONR and done in conjunction with a broad team of researchers from Cornell University, Georgetown, Virginia Tech, and the U.S. Naval Academy.
