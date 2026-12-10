@@ -13,9 +13,9 @@ Videos (.mp4) also go in images/research/; see the <video> block below.
 
 ## Overview
 
-Any surface left in seawater is soon colonized by a biofilm: a slimy layer of bacteria, diatoms and algae held together by the extracellular polymeric substances (EPS) they secrete. On ship hulls and other underwater structures, this "soft fouling" adds drag and noise. Unlike a hard, rough surface, a biofilm is alive, soft and deformable. Its structure and mechanical properties depend on which organisms are in it, how old it is, the conditions it grows under and the surface it grows on. These dependencies are still poorly understood, which makes it hard to predict how a fouled surface will interact with the flow over it.
+Any surface left in seawater is soon colonized by a biofilm: a slimy layer of bacteria, diatoms and algae held together by the extracellular polymeric substances (EPS) they secrete. On ship hulls and other underwater structures, this "soft fouling" adds drag, in some cases a lot of drag. Unlike a hard, rough surface, a biofilm is alive, soft and deformable. Its structure and mechanical properties depend on which organisms are in it, how old it is, the conditions it grows under and the surface it grows on. These dependencies are still poorly understood, which makes it hard to predict how a fouled surface will interact with the flow over it.
 
-Our group grows marine biofilms in the lab and measures how their chemical and physical properties change as their growth environment and the surfaces they colonize are changed. This work is part of a multi-university Multidisciplinary University Research Initiative (MURI) funded by the Office of Naval Research, which brings together biology, materials science, fluid dynamics and acoustics to study turbulent flow over soft fouling.
+Our group grows marine biofilms in the lab and measures how their chemical and physical properties change as their growth environment and the surfaces they colonize are varied. This work is part of a multi-university Multidisciplinary University Research Initiative (MURI) funded by the Office of Naval Research, which brings together biology, materials science, fluid dynamics and acoustics to study turbulent flow over soft fouling.
 
 ## Approach
 
